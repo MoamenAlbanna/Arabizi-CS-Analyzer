@@ -82,4 +82,5 @@ with gr.Blocks(title="Code-Switching Analyzer") as demo:
 
 if __name__ == "__main__":
     # On Google Colab (or with GRADIO_SHARE=1) also make a public share link.
-    demo.launch(share="google.colab" in sys.modules or os.environ.get("GRADIO_SHARE") == "1")
+    demo.launch(share="google.colab" in sys.modules or "COLAB_RELEASE_TAG" in os.environ
+                or os.environ.get("GRADIO_SHARE") == "1")
