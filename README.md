@@ -1,6 +1,8 @@
 # Cross-Lingual Code-Switching Analyzer
 
-📄 Full report: [`docs/Project_Report.pdf`](docs/Project_Report.pdf) (NLP Final Project — Option 1)
+(NLP Final Project — Option 1)
+
+📄 Full report: [`docs/Project_Report.pdf`](docs/Project_Report.pdf)
 
 Takes social-media text that mixes **Arabizi (Franco)**, **Arabic script**, **English** and **French** and returns:
 
