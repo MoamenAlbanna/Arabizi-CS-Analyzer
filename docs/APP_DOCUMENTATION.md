@@ -9,6 +9,9 @@ From the project root folder run `python app/app.py`. The application opens in t
 ## How to analyse a text
 Type or paste the text in the Text box, choose a model with the Model selector, and press the Analyze button or the Enter key. Example sentences are listed under the button; clicking one copies it into the Text box. The text can be in any mix of Arabizi, Arabic script, English and French. Very long texts are cut: the analyzer reads at most 64 words for sentiment and 128 words for language tagging.
 
+## Uploading a text file
+Under the text box on the Analyzer tab, choose a .txt file with one sentence per line and press "Analyze file". Every non-empty line (up to the first 50) is analysed with the model selected above, or with every model if "Compare all" is selected. The results appear on the page, and a CSV file with one row per line and model (text, tags, normalised text, sentiment, probability) can be downloaded under "Results (CSV)". Files saved as UTF-8 work best; files in the Windows Arabic code page (cp1256) are read too.
+
 ## Choosing a model
 The Model selector offers the models that are trained on this machine. Model 1 is the Transformer built from scratch; it is small and fast and runs well on a laptop CPU. Model 2 is XLM-RoBERTa fine-tuned separately for language identification and for sentiment; it is large (about 280 million parameters per task). Model 3 is the multitask model: one shared XLM-RoBERTa encoder with two heads, so one model does both tasks, and it is the most accurate model overall. For Tunisian Arabizi sentiment, Model 1 is often the best choice. If a model is not trained yet, it is not shown in the list.
 

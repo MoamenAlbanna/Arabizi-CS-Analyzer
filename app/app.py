@@ -36,19 +36,63 @@ def render(res, title):
             f"<p><b>Sentiment:</b> {badge}</p>")
 
 
+LEGEND = " ".join(f'<span style="color:{c}">■ {t}</span>' for t, c in TAG_COLORS.items())
+MAX_LINES = 50
+
+
+def model_keys(choice):
+    avail = available()
+    return [k for k in NAMES if avail[k]] if choice == "Compare all" else [k for k, v in NAMES.items() if v == choice]
+
+
 def analyze(text, choice):
     if not text.strip():
         return "<i>Please type a sentence (Arabizi / Arabic / English / French).</i>"
     avail = available()
-    keys = [k for k in NAMES if avail[k]] if choice == "Compare all" else \
-        [k for k, v in NAMES.items() if v == choice]
+    keys = model_keys(choice)
     out = []
     for k in keys:
         if not avail[k]:
             out.append(f"<p>{NAMES[k]} is not trained yet (see README).</p>"); continue
         out.append(render(get(k)(text), NAMES[k]))
-    legend = " ".join(f'<span style="color:{c}">■ {t}</span>' for t, c in TAG_COLORS.items())
-    return f"<p>{legend}</p>" + "<hr>".join(out)
+    return f"<p>{LEGEND}</p>" + "<hr>".join(out)
+
+
+def read_text_file(path):
+    raw = open(path, "rb").read()
+    for enc in ("utf-8-sig", "cp1256", "latin-1"):    # UTF-8 first, then the usual Windows Arabic code page
+        try:
+            return raw.decode(enc)
+        except UnicodeDecodeError:
+            continue
+
+
+def analyze_file(path, choice):
+    """Uploaded .txt file: every non-empty line is analysed as one text (first 50 lines).
+    Returns the results page and a CSV with one row per line and model."""
+    import csv, tempfile
+    if not path:
+        return "<i>Choose a .txt file with one sentence per line.</i>", None
+    lines = [l.strip() for l in read_text_file(path).splitlines() if l.strip()]
+    if not lines:
+        return "<i>The file has no text.</i>", None
+    note = f"<p><i>Showing the first {MAX_LINES} of {len(lines)} lines.</i></p>" if len(lines) > MAX_LINES else ""
+    lines = lines[:MAX_LINES]
+    rows, blocks = [], []
+    for n, line in enumerate(lines, 1):
+        parts = []
+        for k in model_keys(choice):
+            r = get(k)(line)
+            parts.append(render(r, f"Line {n} · {NAMES[k]}"))
+            rows.append({"line": n, "text": line, "model": NAMES[k],
+                         "tags": " ".join(f"{w}/{t}" for w, t in zip(r["tokens"], r["tags"])),
+                         "normalised": r["normalized"], "sentiment": r["sentiment"], "p_positive": r["p_positive"]})
+        blocks.append("".join(parts))
+    out = tempfile.NamedTemporaryFile("w", suffix="_analysis.csv", delete=False, newline="", encoding="utf-8-sig")
+    with out:
+        w = csv.DictWriter(out, fieldnames=list(rows[0]))
+        w.writeheader(); w.writerows(rows)
+    return f"<p>{LEGEND}</p>{note}" + "<hr>".join(blocks), out.name
 
 
 avail = available()
@@ -75,6 +119,12 @@ with gr.Blocks(title="Code-Switching Analyzer") as demo:
                      ["this film was 7elw awi bas el ending was bad"], ["ya3tik el sa7a merci beaucoup"],
                      ["الفيلم ده تحفة بجد"]], inputs=inp)
         btn.click(analyze, [inp, sel], out); inp.submit(analyze, [inp, sel], out)
+        gr.Markdown("**Or upload a text file** (.txt, one sentence per line, up to 50 lines). "
+                    "Every line is analysed with the model chosen above; the results can be downloaded as a CSV.")
+        with gr.Row():
+            upl = gr.File(label="Text file", file_types=[".txt"], type="filepath")
+            csv_out = gr.File(label="Results (CSV)")
+        gr.Button("Analyze file").click(analyze_file, [upl, sel], [out, csv_out])
     with gr.Tab("Help chatbot (RAG)"):
         q = gr.Textbox(label="Ask a question about the application", value="How do I compare the models?")
         qa = gr.Markdown()

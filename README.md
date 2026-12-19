@@ -42,13 +42,15 @@ All raw files are in `data/raw/`; `python -m src.data` rebuilds the cleaned spli
 src/                  data.py  normalize.py  vocab.py  scratch_transformer.py  models_scratch.py
                       exp_scratch.py (Model 1 + scratch MTL)  exp_hf.py (Models 2 & 3)
                       train_utils.py  cs_stats.py  analysis.py  pipeline.py  plotstyle.py
+                      baselines.py (CRF, TF-IDF)  robustness.py (research bonus 5.3)
 notebooks/            01_EDA_preprocessing_tokenization   02_model1_scratch_transformer
                       03_model2_xlmr_finetuning           04_model3_multitask
                       05_comparison_error_analysis
-scripts/              run_scratch.py (all Model-1 runs)  eval_self_annotated.py  make_nb*.py (notebook sources)
-app/                  app.py (Gradio demo, bonus 5.1)  rag.py (documentation chatbot, bonus 5.2)
+scripts/              run_scratch.py (all Model-1 runs)  run_robustness.py  eval_self_annotated.py  make_nb*.py (notebook sources)
+app/                  app.py (Gradio demo with text and .txt upload, bonus 5.1)  rag.py (documentation chatbot, bonus 5.2)
 docs/                 APP_DOCUMENTATION.md (RAG knowledge base)
 annotation/           ANNOTATION_GUIDELINES.md, sample CSVs, agreement.py
+data/lexicons/        en_to_arabizi_swap.csv (148-word swap lexicon for the robustness study)
 results/              *.json (metrics, histories, per-sentence predictions), figures/, models/
 ```
 
@@ -65,6 +67,8 @@ python -m scripts.run_hf all                        # trains Model 2, Model 3 an
 jupyter nbconvert --execute --inplace notebooks/03_model2_xlmr_finetuning.ipynb   # loads those runs (RETRAIN=False)
 jupyter nbconvert --execute --inplace notebooks/04_model3_multitask.ipynb
 jupyter nbconvert --execute --inplace notebooks/05_comparison_error_analysis.ipynb
+python -m scripts.run_robustness                    # research bonus: synthetic code-switching (~12 min CPU)
+python scripts/make_robustness_fig.py
 python app/app.py                                   # demo at http://127.0.0.1:7860
 ```
 The XLM-R checkpoints for the demo app are included in `results/models/compact8/` (~82 MB each). They hold only the trained weights, stored in 8 bits (99.9 % of LID tags and 99.3 % of sentiment labels identical to the full model); the frozen word-embedding matrix is re-read from the `xlm-roberta-base` download (internet needed the first time). `python -m scripts.run_hf main` retrains them from scratch instead.
@@ -85,6 +89,18 @@ XLM-R runs: CPU only (2 cores), word-embedding matrix frozen to fit 8 GB RAM (86
 
 Transliterator (2,694 unseen words): exact match 0.438 / CER 0.185 vs. rule baseline 0.335 / 0.224.
 Full tables: `results/headline_comparison.csv`, `results/ablations.csv`, `results/hparam_sweep_m1_lid.json`, notebook 05.
+
+## Research bonus: robustness to synthetic code-switching
+117 English-only test sentences are turned into code-switched text by swapping English words for Levantine/Egyptian Arabic from a 148-word hand-written lexicon, in Arabizi or Arabic script, at rates up to 39 % of all tokens (3 seeds per rate). Overall LID token accuracy:
+
+| Model | No switches | Arabizi, 16 % | Arabizi, 39 % | Arabic script, 16 % | Arabic script, 39 % |
+|---|---|---|---|---|---|
+| CRF baseline | 96.5 | 89.5 | 84.0 | 96.0 | 95.4 |
+| Model 1 (scratch) | 95.7 | 88.4 | 85.2 | 95.4 | 93.6 |
+| Model 2 (XLM-R) | 96.2 | 90.7 | 90.1 | 91.3 | 93.3 |
+| Model 3 (XLM-R multitask) | 95.9 | 91.2 | 90.2 | 89.4 | 92.2 |
+
+XLM-R degrades least on Arabizi switches, but tags only 43–46 % of lone Arabic-script words correctly (mostly as English), where Model 1 and the CRF are near 100 %: only 1.9 % of Arabic-script training words appear inside a sentence in another language. Details: report section 9.3, `results/robustness.json`, `results/figures/robustness_switch_rate.png`.
 
 ## Use of AI assistance
 Parts of the code, documentation and analysis were drafted with an AI assistant (Claude, Anthropic) and then reviewed, run and checked by the team, as required by the course's academic-integrity rules. Every team member must be able to explain every component — see the per-component explanations in notebooks 02–04.

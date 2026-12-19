@@ -1,0 +1,680 @@
+{
+  "n_sentences": 117,
+  "n_tokens": 1689,
+  "n_english": 1386,
+  "lexicon_entries": 148,
+  "lexicon_coverage_of_english_tokens": 0.4784,
+  "rates": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    1.0
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "models": {
+    "CRF baseline": {
+      "arabizi|0.0": {
+        "acc": 0.9651,
+        "acc_swapped": null,
+        "acc_unswapped_english": 0.987,
+        "acc_switch_points": null,
+        "n_tokens": 1689.0,
+        "n_swapped": 0.0,
+        "n_switch_points": 0.0,
+        "acc_std": 0.0
+      },
+      "arabizi|0.1": {
+        "acc": 0.9278,
+        "acc_swapped": 0.596,
+        "acc_unswapped_english": 0.9772,
+        "acc_switch_points": 0.7407,
+        "n_tokens": 1689.0,
+        "n_swapped": 132.0,
+        "n_switch_points": 232.3333,
+        "acc_std": 0.0037
+      },
+      "arabizi|0.2": {
+        "acc": 0.8948,
+        "acc_swapped": 0.6823,
+        "acc_unswapped_english": 0.9552,
+        "acc_switch_points": 0.7447,
+        "n_tokens": 1689.0,
+        "n_swapped": 278.0,
+        "n_switch_points": 429.6667,
+        "acc_std": 0.0022
+      },
+      "arabizi|0.3": {
+        "acc": 0.8648,
+        "acc_swapped": 0.7229,
+        "acc_unswapped_english": 0.9239,
+        "acc_switch_points": 0.7446,
+        "n_tokens": 1689.0,
+        "n_swapped": 409.0,
+        "n_switch_points": 570.3333,
+        "acc_std": 0.0015
+      },
+      "arabizi|0.4": {
+        "acc": 0.8502,
+        "acc_swapped": 0.7832,
+        "acc_unswapped_english": 0.8844,
+        "acc_switch_points": 0.74,
+        "n_tokens": 1689.0,
+        "n_swapped": 515.0,
+        "n_switch_points": 639.3333,
+        "acc_std": 0.0051
+      },
+      "arabizi|0.5": {
+        "acc": 0.8425,
+        "acc_swapped": 0.8122,
+        "acc_unswapped_english": 0.8562,
+        "acc_switch_points": 0.729,
+        "n_tokens": 1689.0,
+        "n_swapped": 591.0,
+        "n_switch_points": 638.3333,
+        "acc_std": 0.0034
+      },
+      "arabizi|1.0": {
+        "acc": 0.8401,
+        "acc_swapped": 0.8462,
+        "acc_unswapped_english": 0.8243,
+        "acc_switch_points": 0.7161,
+        "n_tokens": 1689.0,
+        "n_swapped": 663.0,
+        "n_switch_points": 620.0,
+        "acc_std": 0.0
+      },
+      "arabic|0.0": {
+        "acc": 0.9651,
+        "acc_swapped": null,
+        "acc_unswapped_english": 0.987,
+        "acc_switch_points": null,
+        "n_tokens": 1689.0,
+        "n_swapped": 0.0,
+        "n_switch_points": 0.0,
+        "acc_std": 0.0
+      },
+      "arabic|0.1": {
+        "acc": 0.9619,
+        "acc_swapped": 0.9798,
+        "acc_unswapped_english": 0.983,
+        "acc_switch_points": 0.9725,
+        "n_tokens": 1689.0,
+        "n_swapped": 132.0,
+        "n_switch_points": 232.3333,
+        "acc_std": 0.0016
+      },
+      "arabic|0.2": {
+        "acc": 0.9597,
+        "acc_swapped": 0.982,
+        "acc_unswapped_english": 0.9786,
+        "acc_switch_points": 0.9705,
+        "n_tokens": 1689.0,
+        "n_swapped": 278.0,
+        "n_switch_points": 429.6667,
+        "acc_std": 0.0017
+      },
+      "arabic|0.3": {
+        "acc": 0.956,
+        "acc_swapped": 0.9894,
+        "acc_unswapped_english": 0.9703,
+        "acc_switch_points": 0.9696,
+        "n_tokens": 1689.0,
+        "n_swapped": 409.0,
+        "n_switch_points": 570.3333,
+        "acc_std": 0.0012
+      },
+      "arabic|0.4": {
+        "acc": 0.9548,
+        "acc_swapped": 0.9923,
+        "acc_unswapped_english": 0.9629,
+        "acc_switch_points": 0.9656,
+        "n_tokens": 1689.0,
+        "n_swapped": 515.0,
+        "n_switch_points": 639.3333,
+        "acc_std": 0.002
+      },
+      "arabic|0.5": {
+        "acc": 0.9546,
+        "acc_swapped": 0.9949,
+        "acc_unswapped_english": 0.958,
+        "acc_switch_points": 0.9635,
+        "n_tokens": 1689.0,
+        "n_swapped": 591.0,
+        "n_switch_points": 638.3333,
+        "acc_std": 0.0003
+      },
+      "arabic|1.0": {
+        "acc": 0.9544,
+        "acc_swapped": 0.997,
+        "acc_unswapped_english": 0.9516,
+        "acc_switch_points": 0.9613,
+        "n_tokens": 1689.0,
+        "n_swapped": 663.0,
+        "n_switch_points": 620.0,
+        "acc_std": 0.0
+      },
+      "seconds": 7.7
+    },
+    "Model 1 (scratch)": {
+      "arabizi|0.0": {
+        "acc": 0.9574,
+        "acc_swapped": null,
+        "acc_unswapped_english": 0.982,
+        "acc_switch_points": null,
+        "n_tokens": 1689.0,
+        "n_swapped": 0.0,
+        "n_switch_points": 0.0,
+        "acc_std": 0.0
+      },
+      "arabizi|0.1": {
+        "acc": 0.9146,
+        "acc_swapped": 0.5884,
+        "acc_unswapped_english": 0.966,
+        "acc_switch_points": 0.7964,
+        "n_tokens": 1689.0,
+        "n_swapped": 132.0,
+        "n_switch_points": 232.3333,
+        "acc_std": 0.0023
+      },
+      "arabizi|0.2": {
+        "acc": 0.8844,
+        "acc_swapped": 0.7134,
+        "acc_unswapped_english": 0.9374,
+        "acc_switch_points": 0.8372,
+        "n_tokens": 1689.0,
+        "n_swapped": 278.0,
+        "n_switch_points": 429.6667,
+        "acc_std": 0.0029
+      },
+      "arabizi|0.3": {
+        "acc": 0.8702,
+        "acc_swapped": 0.8068,
+        "acc_unswapped_english": 0.9116,
+        "acc_switch_points": 0.8672,
+        "n_tokens": 1689.0,
+        "n_swapped": 409.0,
+        "n_switch_points": 570.3333,
+        "acc_std": 0.0027
+      },
+      "arabizi|0.4": {
+        "acc": 0.8619,
+        "acc_swapped": 0.8498,
+        "acc_unswapped_english": 0.8832,
+        "acc_switch_points": 0.876,
+        "n_tokens": 1689.0,
+        "n_swapped": 515.0,
+        "n_switch_points": 639.3333,
+        "acc_std": 0.0047
+      },
+      "arabizi|0.5": {
+        "acc": 0.851,
+        "acc_swapped": 0.8714,
+        "acc_unswapped_english": 0.8478,
+        "acc_switch_points": 0.8674,
+        "n_tokens": 1689.0,
+        "n_swapped": 591.0,
+        "n_switch_points": 638.3333,
+        "acc_std": 0.0019
+      },
+      "arabizi|1.0": {
+        "acc": 0.852,
+        "acc_swapped": 0.902,
+        "acc_unswapped_english": 0.8257,
+        "acc_switch_points": 0.8484,
+        "n_tokens": 1689.0,
+        "n_swapped": 663.0,
+        "n_switch_points": 620.0,
+        "acc_std": 0.0
+      },
+      "arabic|0.0": {
+        "acc": 0.9574,
+        "acc_swapped": null,
+        "acc_unswapped_english": 0.982,
+        "acc_switch_points": null,
+        "n_tokens": 1689.0,
+        "n_swapped": 0.0,
+        "n_switch_points": 0.0,
+        "acc_std": 0.0
+      },
+      "arabic|0.1": {
+        "acc": 0.9574,
+        "acc_swapped": 1.0,
+        "acc_unswapped_english": 0.9748,
+        "acc_switch_points": 1.0,
+        "n_tokens": 1689.0,
+        "n_swapped": 132.0,
+        "n_switch_points": 232.3333,
+        "acc_std": 0.0008
+      },
+      "arabic|0.2": {
+        "acc": 0.9544,
+        "acc_swapped": 0.9964,
+        "acc_unswapped_english": 0.9657,
+        "acc_switch_points": 0.9884,
+        "n_tokens": 1689.0,
+        "n_swapped": 278.0,
+        "n_switch_points": 429.6667,
+        "acc_std": 0.002
+      },
+      "arabic|0.3": {
+        "acc": 0.9493,
+        "acc_swapped": 0.9992,
+        "acc_unswapped_english": 0.9529,
+        "acc_switch_points": 0.9865,
+        "n_tokens": 1689.0,
+        "n_swapped": 409.0,
+        "n_switch_points": 570.3333,
+        "acc_std": 0.0012
+      },
+      "arabic|0.4": {
+        "acc": 0.9434,
+        "acc_swapped": 1.0,
+        "acc_unswapped_english": 0.9357,
+        "acc_switch_points": 0.9802,
+        "n_tokens": 1689.0,
+        "n_swapped": 515.0,
+        "n_switch_points": 639.3333,
+        "acc_std": 0.0006
+      },
+      "arabic|0.5": {
+        "acc": 0.9386,
+        "acc_swapped": 1.0,
+        "acc_unswapped_english": 0.9187,
+        "acc_switch_points": 0.9723,
+        "n_tokens": 1689.0,
+        "n_swapped": 591.0,
+        "n_switch_points": 638.3333,
+        "acc_std": 0.001
+      },
+      "arabic|1.0": {
+        "acc": 0.9361,
+        "acc_swapped": 1.0,
+        "acc_unswapped_english": 0.9032,
+        "acc_switch_points": 0.9565,
+        "n_tokens": 1689.0,
+        "n_swapped": 663.0,
+        "n_switch_points": 620.0,
+        "acc_std": 0.0
+      },
+      "seconds": 4.9
+    },
+    "Model 2 (XLM-R)": {
+      "arabizi|0.0": {
+        "acc": 0.9615,
+        "acc_swapped": null,
+        "acc_unswapped_english": 0.9762,
+        "acc_switch_points": null,
+        "n_tokens": 1689.0,
+        "n_swapped": 0.0,
+        "n_switch_points": 0.0,
+        "acc_std": 0.0
+      },
+      "arabizi|0.1": {
+        "acc": 0.925,
+        "acc_swapped": 0.5429,
+        "acc_unswapped_english": 0.9724,
+        "acc_switch_points": 0.761,
+        "n_tokens": 1689.0,
+        "n_swapped": 132.0,
+        "n_switch_points": 232.3333,
+        "acc_std": 0.0037
+      },
+      "arabizi|0.2": {
+        "acc": 0.9067,
+        "acc_swapped": 0.7254,
+        "acc_unswapped_english": 0.9603,
+        "acc_switch_points": 0.8388,
+        "n_tokens": 1689.0,
+        "n_swapped": 278.0,
+        "n_switch_points": 429.6667,
+        "acc_std": 0.005
+      },
+      "arabizi|0.3": {
+        "acc": 0.9023,
+        "acc_swapped": 0.815,
+        "acc_unswapped_english": 0.9481,
+        "acc_switch_points": 0.8772,
+        "n_tokens": 1689.0,
+        "n_swapped": 409.0,
+        "n_switch_points": 570.3333,
+        "acc_std": 0.0008
+      },
+      "arabizi|0.4": {
+        "acc": 0.8978,
+        "acc_swapped": 0.8576,
+        "acc_unswapped_english": 0.9315,
+        "acc_switch_points": 0.8781,
+        "n_tokens": 1689.0,
+        "n_swapped": 515.0,
+        "n_switch_points": 639.3333,
+        "acc_std": 0.0028
+      },
+      "arabizi|0.5": {
+        "acc": 0.8982,
+        "acc_swapped": 0.8821,
+        "acc_unswapped_english": 0.9212,
+        "acc_switch_points": 0.883,
+        "n_tokens": 1689.0,
+        "n_swapped": 591.0,
+        "n_switch_points": 638.3333,
+        "acc_std": 0.0009
+      },
+      "arabizi|1.0": {
+        "acc": 0.9011,
+        "acc_swapped": 0.9005,
+        "acc_unswapped_english": 0.917,
+        "acc_switch_points": 0.8952,
+        "n_tokens": 1689.0,
+        "n_swapped": 663.0,
+        "n_switch_points": 620.0,
+        "acc_std": 0.0
+      },
+      "arabic|0.0": {
+        "acc": 0.9615,
+        "acc_swapped": null,
+        "acc_unswapped_english": 0.9762,
+        "acc_switch_points": null,
+        "n_tokens": 1689.0,
+        "n_swapped": 0.0,
+        "n_switch_points": 0.0,
+        "acc_std": 0.0
+      },
+      "arabic|0.1": {
+        "acc": 0.9201,
+        "acc_swapped": 0.4571,
+        "acc_unswapped_english": 0.9742,
+        "acc_switch_points": 0.7152,
+        "n_tokens": 1689.0,
+        "n_swapped": 132.0,
+        "n_switch_points": 232.3333,
+        "acc_std": 0.0044
+      },
+      "arabic|0.2": {
+        "acc": 0.913,
+        "acc_swapped": 0.7278,
+        "acc_unswapped_english": 0.9645,
+        "acc_switch_points": 0.8417,
+        "n_tokens": 1689.0,
+        "n_swapped": 278.0,
+        "n_switch_points": 429.6667,
+        "acc_std": 0.0017
+      },
+      "arabic|0.3": {
+        "acc": 0.9159,
+        "acc_swapped": 0.877,
+        "acc_unswapped_english": 0.94,
+        "acc_switch_points": 0.8937,
+        "n_tokens": 1689.0,
+        "n_swapped": 409.0,
+        "n_switch_points": 570.3333,
+        "acc_std": 0.0022
+      },
+      "arabic|0.4": {
+        "acc": 0.9195,
+        "acc_swapped": 0.9243,
+        "acc_unswapped_english": 0.9265,
+        "acc_switch_points": 0.9066,
+        "n_tokens": 1689.0,
+        "n_swapped": 515.0,
+        "n_switch_points": 639.3333,
+        "acc_std": 0.0018
+      },
+      "arabic|0.5": {
+        "acc": 0.9268,
+        "acc_swapped": 0.9464,
+        "acc_unswapped_english": 0.9245,
+        "acc_switch_points": 0.9144,
+        "n_tokens": 1689.0,
+        "n_swapped": 591.0,
+        "n_switch_points": 638.3333,
+        "acc_std": 0.0023
+      },
+      "arabic|1.0": {
+        "acc": 0.9325,
+        "acc_swapped": 0.9548,
+        "acc_unswapped_english": 0.9267,
+        "acc_switch_points": 0.9177,
+        "n_tokens": 1689.0,
+        "n_swapped": 663.0,
+        "n_switch_points": 620.0,
+        "acc_std": 0.0
+      },
+      "seconds": 275.1
+    },
+    "Model 3 (XLM-R multitask)": {
+      "arabizi|0.0": {
+        "acc": 0.9586,
+        "acc_swapped": null,
+        "acc_unswapped_english": 0.974,
+        "acc_switch_points": null,
+        "n_tokens": 1689.0,
+        "n_swapped": 0.0,
+        "n_switch_points": 0.0,
+        "acc_std": 0.0
+      },
+      "arabizi|0.1": {
+        "acc": 0.9246,
+        "acc_swapped": 0.5707,
+        "acc_unswapped_english": 0.9713,
+        "acc_switch_points": 0.7663,
+        "n_tokens": 1689.0,
+        "n_swapped": 132.0,
+        "n_switch_points": 232.3333,
+        "acc_std": 0.0037
+      },
+      "arabizi|0.2": {
+        "acc": 0.9124,
+        "acc_swapped": 0.747,
+        "acc_unswapped_english": 0.9615,
+        "acc_switch_points": 0.8442,
+        "n_tokens": 1689.0,
+        "n_swapped": 278.0,
+        "n_switch_points": 429.6667,
+        "acc_std": 0.0037
+      },
+      "arabizi|0.3": {
+        "acc": 0.9051,
+        "acc_swapped": 0.8191,
+        "acc_unswapped_english": 0.9512,
+        "acc_switch_points": 0.872,
+        "n_tokens": 1689.0,
+        "n_swapped": 409.0,
+        "n_switch_points": 570.3333,
+        "acc_std": 0.0049
+      },
+      "arabizi|0.4": {
+        "acc": 0.9011,
+        "acc_swapped": 0.8731,
+        "acc_unswapped_english": 0.9311,
+        "acc_switch_points": 0.877,
+        "n_tokens": 1689.0,
+        "n_swapped": 515.0,
+        "n_switch_points": 639.3333,
+        "acc_std": 0.0022
+      },
+      "arabizi|0.5": {
+        "acc": 0.9011,
+        "acc_swapped": 0.8861,
+        "acc_unswapped_english": 0.9266,
+        "acc_switch_points": 0.8815,
+        "n_tokens": 1689.0,
+        "n_swapped": 591.0,
+        "n_switch_points": 638.3333,
+        "acc_std": 0.0017
+      },
+      "arabizi|1.0": {
+        "acc": 0.9023,
+        "acc_swapped": 0.905,
+        "acc_unswapped_english": 0.9184,
+        "acc_switch_points": 0.8919,
+        "n_tokens": 1689.0,
+        "n_swapped": 663.0,
+        "n_switch_points": 620.0,
+        "acc_std": 0.0
+      },
+      "arabic|0.0": {
+        "acc": 0.9586,
+        "acc_swapped": null,
+        "acc_unswapped_english": 0.974,
+        "acc_switch_points": null,
+        "n_tokens": 1689.0,
+        "n_swapped": 0.0,
+        "n_switch_points": 0.0,
+        "acc_std": 0.0
+      },
+      "arabic|0.1": {
+        "acc": 0.9159,
+        "acc_swapped": 0.4267,
+        "acc_unswapped_english": 0.9732,
+        "acc_switch_points": 0.702,
+        "n_tokens": 1689.0,
+        "n_swapped": 132.0,
+        "n_switch_points": 232.3333,
+        "acc_std": 0.0046
+      },
+      "arabic|0.2": {
+        "acc": 0.8944,
+        "acc_swapped": 0.5959,
+        "acc_unswapped_english": 0.9675,
+        "acc_switch_points": 0.7787,
+        "n_tokens": 1689.0,
+        "n_swapped": 278.0,
+        "n_switch_points": 429.6667,
+        "acc_std": 0.0056
+      },
+      "arabic|0.3": {
+        "acc": 0.8968,
+        "acc_swapped": 0.7531,
+        "acc_unswapped_english": 0.9567,
+        "acc_switch_points": 0.8388,
+        "n_tokens": 1689.0,
+        "n_swapped": 409.0,
+        "n_switch_points": 570.3333,
+        "acc_std": 0.0061
+      },
+      "arabic|0.4": {
+        "acc": 0.9043,
+        "acc_swapped": 0.8356,
+        "acc_unswapped_english": 0.946,
+        "acc_switch_points": 0.8671,
+        "n_tokens": 1689.0,
+        "n_swapped": 515.0,
+        "n_switch_points": 639.3333,
+        "acc_std": 0.0046
+      },
+      "arabic|0.5": {
+        "acc": 0.9153,
+        "acc_swapped": 0.8833,
+        "acc_unswapped_english": 0.9442,
+        "acc_switch_points": 0.8815,
+        "n_tokens": 1689.0,
+        "n_swapped": 591.0,
+        "n_switch_points": 638.3333,
+        "acc_std": 0.0
+      },
+      "arabic|1.0": {
+        "acc": 0.9218,
+        "acc_swapped": 0.9035,
+        "acc_unswapped_english": 0.9447,
+        "acc_switch_points": 0.8887,
+        "n_tokens": 1689.0,
+        "n_swapped": 663.0,
+        "n_switch_points": 620.0,
+        "acc_std": 0.0
+      },
+      "seconds": 254.6
+    }
+  },
+  "achieved": {
+    "arabizi|0.0": {
+      "share_of_all_tokens": 0.0,
+      "share_of_english_tokens": 0.0
+    },
+    "arabizi|0.1": {
+      "share_of_all_tokens": 0.0782,
+      "share_of_english_tokens": 0.0952
+    },
+    "arabizi|0.2": {
+      "share_of_all_tokens": 0.1646,
+      "share_of_english_tokens": 0.2006
+    },
+    "arabizi|0.3": {
+      "share_of_all_tokens": 0.2422,
+      "share_of_english_tokens": 0.2951
+    },
+    "arabizi|0.4": {
+      "share_of_all_tokens": 0.3049,
+      "share_of_english_tokens": 0.3716
+    },
+    "arabizi|0.5": {
+      "share_of_all_tokens": 0.3499,
+      "share_of_english_tokens": 0.4264
+    },
+    "arabizi|1.0": {
+      "share_of_all_tokens": 0.3925,
+      "share_of_english_tokens": 0.4784
+    },
+    "arabic|0.0": {
+      "share_of_all_tokens": 0.0,
+      "share_of_english_tokens": 0.0
+    },
+    "arabic|0.1": {
+      "share_of_all_tokens": 0.0782,
+      "share_of_english_tokens": 0.0952
+    },
+    "arabic|0.2": {
+      "share_of_all_tokens": 0.1646,
+      "share_of_english_tokens": 0.2006
+    },
+    "arabic|0.3": {
+      "share_of_all_tokens": 0.2422,
+      "share_of_english_tokens": 0.2951
+    },
+    "arabic|0.4": {
+      "share_of_all_tokens": 0.3049,
+      "share_of_english_tokens": 0.3716
+    },
+    "arabic|0.5": {
+      "share_of_all_tokens": 0.3499,
+      "share_of_english_tokens": 0.4264
+    },
+    "arabic|1.0": {
+      "share_of_all_tokens": 0.3925,
+      "share_of_english_tokens": 0.4784
+    }
+  },
+  "example": {
+    "arabizi|0.0": "But then again , that 's something I would say .",
+    "arabizi|0.3": "But then marra , that 's shi I would 2ool .",
+    "arabizi|0.5": "But ba3dein marra , inno 's something Ana would say .",
+    "arabizi|1.0": "Bas ba3dein marra , inno 's shi Ana would 2ool .",
+    "arabic|0.0": "But then again , that 's something I would say .",
+    "arabic|0.3": "But then \u0645\u0631\u0629 , that 's \u0634\u064a I would \u0642\u0648\u0644 .",
+    "arabic|0.5": "But \u0628\u0639\u062f\u064a\u0646 \u0645\u0631\u0629 , \u0627\u0646\u0648 's something \u0627\u0646\u0627 would say .",
+    "arabic|1.0": "\u0628\u0633 \u0628\u0639\u062f\u064a\u0646 \u0645\u0631\u0629 , \u0627\u0646\u0648 's \u0634\u064a \u0627\u0646\u0627 would \u0642\u0648\u0644 ."
+  },
+  "diagnosis": {
+    "model3_predictions_for_switched_words|arabic|0.1": {
+      "english": 204,
+      "arabic": 169,
+      "other": 16,
+      "arabizi": 1,
+      "shared": 1
+    },
+    "model3_predictions_for_switched_words|arabizi|0.1": {
+      "arabizi": 226,
+      "english": 112,
+      "shared": 42,
+      "other": 11
+    },
+    "train_arabic_script_tokens": 1985,
+    "train_arabic_script_tokens_as_sentence_minority": 38
+  }
+}
