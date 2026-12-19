@@ -2,6 +2,8 @@
 
 (NLP Final Project — Option 1)
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MoamenAlbanna/Arabizi-CS-Analyzer/blob/main/notebooks/00_run_on_colab.ipynb) — run the demo in the browser, nothing to install.
+
 📄 Full report: [`docs/Project_Report.pdf`](docs/Project_Report.pdf)
 
 Takes social-media text that mixes **Arabizi (Franco)**, **Arabic script**, **English** and **French** and returns:
@@ -67,7 +69,7 @@ jupyter nbconvert --execute --inplace notebooks/04_model3_multitask.ipynb
 jupyter nbconvert --execute --inplace notebooks/05_comparison_error_analysis.ipynb
 python app/app.py                                   # demo at http://127.0.0.1:7860
 ```
-XLM-R checkpoints for the demo app ship separately as `xlmr8-m3-mtl.zip`, `xlmr8-m2-lid.zip` and `xlmr8-m2-sent.zip` (~80 MB each): unzip them into the project root so the files land in `results/models/compact8/`. They hold only the trained weights, stored in 8 bits (99.9 % of LID tags and 99.3 % of sentiment labels identical to the full model); the frozen word-embedding matrix is re-read from the `xlm-roberta-base` download (internet needed the first time). `python -m scripts.run_hf main` retrains them from scratch instead.
+The XLM-R checkpoints for the demo app are included in `results/models/compact8/` (~82 MB each). They hold only the trained weights, stored in 8 bits (99.9 % of LID tags and 99.3 % of sentiment labels identical to the full model); the frozen word-embedding matrix is re-read from the `xlm-roberta-base` download (internet needed the first time). `python -m scripts.run_hf main` retrains them from scratch instead.
 Seeds are fixed (42; Model-1 main runs repeated with seeds 1 and 2). Every number in the report is read from `results/*.json`, produced by the code above.
 
 ## Results (test sets)

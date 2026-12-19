@@ -1,6 +1,5 @@
 __pycache__/
 .ipynb_checkpoints/
 results/models/compact/
-results/models/compact8/
 results/models/m2_*/
 results/models/m3_*/
