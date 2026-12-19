@@ -1,0 +1,64 @@
+{
+  "sentences": 150,
+  "tokens": 2051,
+  "agreement": 0.9157,
+  "cohen_kappa": 0.8398,
+  "labels": [
+    "arabic",
+    "arabizi",
+    "english",
+    "other",
+    "shared"
+  ],
+  "confusion_rows_autotag_cols_model3": [
+    [
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      269,
+      36,
+      26,
+      42
+    ],
+    [
+      0,
+      17,
+      1289,
+      9,
+      24
+    ],
+    [
+      0,
+      0,
+      4,
+      274,
+      1
+    ],
+    [
+      0,
+      6,
+      8,
+      0,
+      44
+    ]
+  ],
+  "per_tag_agreement": {
+    "arabic": 1.0,
+    "arabizi": 0.7212,
+    "english": 0.9627,
+    "other": 0.9821,
+    "shared": 0.7586
+  },
+  "autotag_distribution": {
+    "english": 1339,
+    "arabizi": 373,
+    "other": 279,
+    "shared": 58,
+    "arabic": 2
+  }
+}

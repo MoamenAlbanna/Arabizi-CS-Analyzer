@@ -1,4 +1,6 @@
-# Cross-Lingual Code-Switching Analyzer (NLP Final Project — Option 1)
+# Cross-Lingual Code-Switching Analyzer
+
+📄 Full report: [`docs/Project_Report.pdf`](docs/Project_Report.pdf) (NLP Final Project — Option 1)
 
 Takes social-media text that mixes **Arabizi (Franco)**, **Arabic script**, **English** and **French** and returns:
 
@@ -29,7 +31,7 @@ Required ablations (with/without normalisation, with/without character features)
 | Sentiment (Arabizi, Tunisian) | TUNIZI (Fourati et al., 2020) — 3,000 YouTube comments | as published by iCompass |
 | Sentiment (Arabic script, Egyptian) | ASTD (Nabil et al., 2015) — POS/NEG tweets only | GPL-2.0 (`data/raw/ASTD_LICENSE`) |
 | Transliteration pairs | DODa — Darija Open Dataset (Latin↔Arabic) | CC BY-NC 4.0 (`data/raw/DODA_LICENSE`) |
-| Self-annotated sample | 150 unlabelled Reddit sentences from the same corpus' raw part, + guidelines | `annotation/` |
+| Self-annotated sample | 150 unlabelled Reddit sentences from the same corpus' raw part, + guidelines (human labels not yet collected; Model 3 vs corpus auto-tags: 91.6 % agreement, κ 0.84, `scripts/sample_model_vs_autotag.py`) | `annotation/` |
 
 All raw files are in `data/raw/`; `python -m src.data` rebuilds the cleaned splits in `data/processed/` (LID split **by post**, 80/10/10, seed 42; sentiment stratified by source × label).
 
