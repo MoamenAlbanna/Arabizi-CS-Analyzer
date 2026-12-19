@@ -47,7 +47,8 @@ notebooks/            01_EDA_preprocessing_tokenization   02_model1_scratch_tran
                       03_model2_xlmr_finetuning           04_model3_multitask
                       05_comparison_error_analysis
 scripts/              run_scratch.py (all Model-1 runs)  run_robustness.py  eval_self_annotated.py  make_nb*.py (notebook sources)
-app/                  app.py (Gradio demo with text and .txt upload, bonus 5.1)  rag.py (documentation chatbot, bonus 5.2)
+app/                  app.py (Gradio demo with text and .txt upload, bonus 5.1)
+streamlit_demo/       streamlit_app.py (hosted live demo, Models 1 and 3, for Streamlit Community Cloud)  rag.py (documentation chatbot, bonus 5.2)
 docs/                 APP_DOCUMENTATION.md (RAG knowledge base)
 annotation/           ANNOTATION_GUIDELINES.md, sample CSVs, agreement.py
 data/lexicons/        en_to_arabizi_swap.csv (148-word swap lexicon for the robustness study)
@@ -70,6 +71,7 @@ jupyter nbconvert --execute --inplace notebooks/05_comparison_error_analysis.ipy
 python -m scripts.run_robustness                    # research bonus: synthetic code-switching (~12 min CPU)
 python scripts/make_robustness_fig.py
 python app/app.py                                   # demo at http://127.0.0.1:7860
+streamlit run streamlit_demo/streamlit_app.py       # the same demo in Streamlit (what the hosted link runs)
 ```
 The XLM-R checkpoints for the demo app are included in `results/models/compact8/` (~82 MB each). They hold only the trained weights, stored in 8 bits (99.9 % of LID tags and 99.3 % of sentiment labels identical to the full model); the frozen word-embedding matrix is re-read from the `xlm-roberta-base` download (internet needed the first time). `python -m scripts.run_hf main` retrains them from scratch instead.
 Seeds are fixed (42; Model-1 main runs repeated with seeds 1 and 2). Every number in the report is read from `results/*.json`, produced by the code above.
