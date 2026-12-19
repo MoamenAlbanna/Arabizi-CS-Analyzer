@@ -86,6 +86,8 @@ XLM-R runs: CPU only (2 cores), word-embedding matrix frozen to fit 8 GB RAM (86
 Transliterator (2,694 unseen words): exact match 0.438 / CER 0.185 vs. rule baseline 0.335 / 0.224.
 Full tables: `results/headline_comparison.csv`, `results/ablations.csv`, `results/hparam_sweep_m1_lid.json`, notebook 05.
 
+## Use of AI assistance
+Parts of the code, documentation and analysis were drafted with an AI assistant (Claude, Anthropic) and then reviewed, run and checked by the team, as required by the course's academic-integrity rules. Every team member must be able to explain every component — see the per-component explanations in notebooks 02–04.
 
 ## Individual contributions
 | Member | Main part | Model / experiment owned | Code and notebooks |
