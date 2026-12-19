@@ -1,0 +1,119 @@
+[
+  {
+    "cfg": "default",
+    "d_model": 128,
+    "n_layers": 2,
+    "lr": 0.001,
+    "dropout": 0.1,
+    "val_macro_f1": 0.7911005090232018,
+    "test_macro_f1": 0.7599543420336746,
+    "epochs": 20,
+    "default": true
+  },
+  {
+    "cfg": {
+      "d_model": 64,
+      "n_layers": 2,
+      "lr": 0.001
+    },
+    "dropout": 0.1,
+    "d_model": 64,
+    "n_layers": 2,
+    "lr": 0.001,
+    "val_macro_f1": 0.7777427468096327,
+    "test_macro_f1": 0.7643855889535387,
+    "epochs": 15,
+    "default": false
+  },
+  {
+    "cfg": {
+      "d_model": 256,
+      "n_layers": 2,
+      "lr": 0.001
+    },
+    "dropout": 0.1,
+    "d_model": 256,
+    "n_layers": 2,
+    "lr": 0.001,
+    "val_macro_f1": 0.7648063298673521,
+    "test_macro_f1": 0.7533061896882235,
+    "epochs": 21,
+    "default": false
+  },
+  {
+    "cfg": {
+      "d_model": 128,
+      "n_layers": 1,
+      "lr": 0.001
+    },
+    "dropout": 0.1,
+    "d_model": 128,
+    "n_layers": 1,
+    "lr": 0.001,
+    "val_macro_f1": 0.7519424528429411,
+    "test_macro_f1": 0.7555475850667593,
+    "epochs": 19,
+    "default": false
+  },
+  {
+    "cfg": {
+      "d_model": 128,
+      "n_layers": 4,
+      "lr": 0.001
+    },
+    "dropout": 0.1,
+    "d_model": 128,
+    "n_layers": 4,
+    "lr": 0.001,
+    "val_macro_f1": 0.7443745937170633,
+    "test_macro_f1": 0.732654246849434,
+    "epochs": 15,
+    "default": false
+  },
+  {
+    "cfg": {
+      "d_model": 128,
+      "n_layers": 2,
+      "lr": 0.0003
+    },
+    "dropout": 0.1,
+    "d_model": 128,
+    "n_layers": 2,
+    "lr": 0.0003,
+    "val_macro_f1": 0.7638472791062559,
+    "test_macro_f1": 0.7580345997777914,
+    "epochs": 27,
+    "default": false
+  },
+  {
+    "cfg": {
+      "d_model": 128,
+      "n_layers": 2,
+      "lr": 0.003
+    },
+    "dropout": 0.1,
+    "d_model": 128,
+    "n_layers": 2,
+    "lr": 0.003,
+    "val_macro_f1": 0.8462562066028715,
+    "test_macro_f1": 0.7783259366261338,
+    "epochs": 21,
+    "default": false
+  },
+  {
+    "cfg": {
+      "d_model": 128,
+      "n_layers": 2,
+      "lr": 0.001,
+      "dropout": 0.3
+    },
+    "dropout": 0.3,
+    "d_model": 128,
+    "n_layers": 2,
+    "lr": 0.001,
+    "val_macro_f1": 0.7734474226833892,
+    "test_macro_f1": 0.777601011438036,
+    "epochs": 16,
+    "default": false
+  }
+]

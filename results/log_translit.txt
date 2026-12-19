@@ -1,0 +1,12 @@
+epoch 01 | train_loss 2.3044 | val_loss 1.2019 | val_score 0.0560 | 82.0s *
+epoch 02 | train_loss 1.6687 | val_loss 0.9818 | val_score 0.0900 | 77.0s *
+epoch 03 | train_loss 1.5494 | val_loss 0.8936 | val_score 0.1120 | 101.2s *
+epoch 04 | train_loss 1.4700 | val_loss 0.7842 | val_score 0.1760 | 760.3s *
+epoch 05 | train_loss 1.3936 | val_loss 0.7152 | val_score 0.2000 | 81.3s *
+epoch 06 | train_loss 1.3341 | val_loss 0.6615 | val_score 0.2440 | 82.3s *
+epoch 07 | train_loss 1.2755 | val_loss 0.6458 | val_score 0.2660 | 81.6s *
+epoch 08 | train_loss 1.2343 | val_loss 0.5804 | val_score 0.3180 | 90.9s *
+epoch 09 | train_loss 1.1958 | val_loss 0.5496 | val_score 0.3300 | 87.9s *
+epoch 10 | train_loss 1.1659 | val_loss 0.5364 | val_score 0.3580 | 86.4s *
+epoch 11 | train_loss 1.1388 | val_loss 0.5071 | val_score 0.3920 | 101.2s *
+epoch 12 | train_loss 1.1180 | val_loss 0.4920 | val_score 0.3860 | 88.2s

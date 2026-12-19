@@ -1,0 +1,13 @@
+model,task,char features,normalisation,macro-F1,accuracy
+Model 1 (scratch),LID,False,False,0.7417189403570158,0.883177570093458
+Model 1 (scratch),LID,False,True,0.7360481846702797,0.8948598130841121
+Model 1 (scratch),LID,True,False,0.7599543420336746,0.928446261682243
+Model 1 (scratch),LID,True,True,0.7817825462105435,0.9404205607476636
+Model 2 (xlm-roberta-base),LID,False,False,0.8778864860413709,0.9637595757218621
+Model 2 (xlm-roberta-base),LID,False,True,0.8701716117128907,0.9608131997642899
+Model 1 (scratch),Sentiment,False,False,0.6851741942123952,0.6887661141804788
+Model 1 (scratch),Sentiment,False,True,0.7130420270909243,0.7200736648250461
+Model 1 (scratch),Sentiment,True,False,0.757558980586859,0.7697974217311234
+Model 1 (scratch),Sentiment,True,True,0.7347731906218145,0.7458563535911602
+Model 2 (xlm-roberta-base),Sentiment,False,False,0.7476237613223915,0.7587476979742173
+Model 2 (xlm-roberta-base),Sentiment,False,True,0.7729047008308705,0.7790055248618785

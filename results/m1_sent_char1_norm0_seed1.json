@@ -1,0 +1,3930 @@
+{
+  "name": "m1_sent_char1_norm0_seed1",
+  "use_chars": true,
+  "norm": false,
+  "history": {
+    "train_loss": [
+      0.6582911290666636,
+      0.5775117977138828,
+      0.5101562300149132,
+      0.4419317821807721,
+      0.3750289823202526,
+      0.30628872775089216,
+      0.24480015653021195,
+      0.19548644444576518,
+      0.163691198823097,
+      0.12010900138685589,
+      0.11059933445786181,
+      0.08429310183547546,
+      0.07370057089685682,
+      0.08287761184842299,
+      0.06535762976337163,
+      0.05798467303290689,
+      0.060895809326586246,
+      0.06270801238219172,
+      0.05840137135044857
+    ],
+    "val_loss": [
+      0.6149901816858112,
+      0.6205764896961865,
+      0.5858514480169307,
+      0.5624340436735206,
+      0.5635036991885134,
+      0.5791787223043143,
+      0.6698358440926062,
+      0.7291629011459773,
+      0.7695436776233202,
+      0.93271052815418,
+      0.9300444341276671,
+      1.0983617336490976,
+      1.1160408743617722,
+      1.1294834460123249,
+      1.3849213672167249,
+      1.1733154627060582,
+      1.3382265361413552,
+      1.1498748154051834,
+      1.271992144224613
+    ],
+    "val_score": [
+      0.6155456364475912,
+      0.6320496329869466,
+      0.698787837282564,
+      0.7010998420573559,
+      0.703783713013878,
+      0.7371218441951732,
+      0.7395005208618894,
+      0.7493483731019523,
+      0.7440789497353831,
+      0.7424609242269793,
+      0.7470238923038411,
+      0.7256057040011076,
+      0.7649011401356617,
+      0.7416312136139722,
+      0.7200727154330366,
+      0.7401761832471005,
+      0.7196543572185539,
+      0.730929323819232,
+      0.7273249001649967
+    ],
+    "epoch_time": [
+      11.832780361175537,
+      11.016318321228027,
+      11.042003393173218,
+      11.431161403656006,
+      11.456104278564453,
+      11.982442855834961,
+      11.830615758895874,
+      11.46569013595581,
+      11.51346230506897,
+      12.036824226379395,
+      11.963845014572144,
+      11.695952653884888,
+      11.58840560913086,
+      11.53051209449768,
+      11.798090696334839,
+      11.45060920715332,
+      13.039290189743042,
+      13.149885892868042,
+      12.908696413040161
+    ],
+    "best_epoch": 13,
+    "best_val_score": 0.7649011401356617,
+    "train_time_sec": 224.73269081115723
+  },
+  "test": {
+    "accuracy": 0.7458563535911602,
+    "macro_f1": 0.7339218248444734,
+    "per_class": {
+      "negative": {
+        "precision": 0.7624633431085044,
+        "recall": 0.8201892744479495,
+        "f1-score": 0.790273556231003,
+        "support": 317.0
+      },
+      "positive": {
+        "precision": 0.7178217821782178,
+        "recall": 0.6415929203539823,
+        "f1-score": 0.677570093457944,
+        "support": 226.0
+      },
+      "accuracy": 0.7458563535911602,
+      "macro avg": {
+        "precision": 0.7401425626433611,
+        "recall": 0.7308910974009659,
+        "f1-score": 0.7339218248444734,
+        "support": 543.0
+      },
+      "weighted avg": {
+        "precision": 0.7438832459257332,
+        "recall": 0.7458563535911602,
+        "f1-score": 0.7433656693309822,
+        "support": 543.0
+      }
+    }
+  },
+  "inference_sec": 0.3209109306335449,
+  "n_params": 3262274,
+  "predictions": [
+    {
+      "text": "#إبراهيم_محلب هايدخل التاريخ وهايحل مشكلة سد النهضة وإبقو إفتكرو إن مدرستى#دى_لاسال قدمت هدية لمصر من أحد خريجيها الناجحين",
+      "source": "astd",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9815025925636292
+    },
+    {
+      "text": "bravo vraiment yasser 7lowa abda3tou fiha",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9999943971633911
+    },
+    {
+      "text": "أمير العمري: \"الشتا اللي فات\": شهادة سينمائية بليغة عن الثورة",
+      "source": "astd",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.0019713756628334522
+    },
+    {
+      "text": "maryem dabe8 azyen",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.00012692944437731057
+    },
+    {
+      "text": "ma3lmaa zeyda",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9586535692214966
+    },
+    {
+      "text": "في كل إعلاناتهم المدفوعة بملايين الدولارات في صحف اميركا واوروبا يركز الكذابون علي ان الاخوان حرقوا ٩٠كنيسه في",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 5.604444595519453e-05
+    },
+    {
+      "text": "bastardi",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.00013031296839471906
+    },
+    {
+      "text": "we7ed khamej hal jlasi hedha anten men sabat",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0013186270371079445
+    },
+    {
+      "text": "tfarajt 3liih foukk 5 marattt",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 5.1816099585266784e-05
+    },
+    {
+      "text": "bravo meriem",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9999963045120239
+    },
+    {
+      "text": "درية شرف الدين امرأة على الوشين لا مهنية ولا اخلاق ولا وطنية ولا حياء الملايين ملأوا شوارع مصر وشاشاتها تنقل ميادين اخلاها الجيش للتصوير",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.05513998121023178
+    },
+    {
+      "text": "إحنا إعلام نكدي والمسئول الأول عن حالة الكأبة الموجودة على وشوش المصريين …",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 9.66542138485238e-05
+    },
+    {
+      "text": "رئيس يطبق الشريعة دون أن يكون مسلما ولايسير في مواكب مصفحة ولا يكذب على الناس بحركات إستعراضية ويفتح قصره للفقراء",
+      "source": "astd",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 9.087932266993448e-05
+    },
+    {
+      "text": "hedha el 20h mte3ek si bayrem hhh",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.08371393382549286
+    },
+    {
+      "text": "birasmi jadour",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.997923731803894
+    },
+    {
+      "text": "commenter laabed lotef mentailty 0",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 4.168064333498478e-05
+    },
+    {
+      "text": "اسرائيل تحتل فلسطين من عام 1948 فى 65 عاما لم تعتقل اسرائيل من بنات فلسطين ما اعتقله الانقلاب من بنات مصر فى 4 شهور انحطاط",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.00010617959924275056
+    },
+    {
+      "text": "clip ytir brabooo fahmi w bendirman nasma3ha kol youm 10000 maraa bravooo",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.999944806098938
+    },
+    {
+      "text": "على نفس الأساس دولة البطش وحقارة المواطن دولة اللعنة على الحقوق",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 1.2052983947796747e-05
+    },
+    {
+      "text": "tmanit ken 5arej album haka amazing prod",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.0055826143361628056
+    },
+    {
+      "text": "malla 3ifch nbravo mariem dabbe8",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.6713274121284485
+    },
+    {
+      "text": "رحم الله الأستاذ سلامة أحمد سلامة، قلم الضمير والإنسانية والتسامح وحب المساواة تعلمت من كتاباته ومنه الكثير ستفتقده مصر في لحظة صعبة",
+      "source": "astd",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9998962879180908
+    },
+    {
+      "text": "الدكتور عبد المنعم: \"إن لحم كتافنا من خير أبنا مصر البسطاء في الأحياء الفقيرة و على ضفوف الترع\"",
+      "source": "astd",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.1719818413257599
+    },
+    {
+      "text": "الأنذال كان المخطط ليومنا المنقضى هذا ، من خصوم الوطن والإنسانية ، هو تحقيق أعلى نسبة عنف وحرق واقتحام وقتل ،",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.020897386595606804
+    },
+    {
+      "text": "dhahra m7afdhinhom kol chey w 7atta chey ma nou s7i7",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.00010657704115146771
+    },
+    {
+      "text": "Ahna nifrhou ki banzartiya nous présente et personnellement je suis fière d'elle",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.22027069330215454
+    },
+    {
+      "text": "clip w ghneya mo3abrin",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9999889135360718
+    },
+    {
+      "text": "ايام حلوه الايام #عمرو_دياب",
+      "source": "astd",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9999501705169678
+    },
+    {
+      "text": "allah yarham el omm elli jabatek",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.999755322933197
+    },
+    {
+      "text": "betawfi9 tata latifa",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.002088741632178426
+    },
+    {
+      "text": "ya 7asra wlh",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 7.637544513272587e-06
+    },
+    {
+      "text": "looooooooooool demo9ratanize oy y oy mnin sma3 biha hedi mdrrrrrrrrrrr",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.02356553263962269
+    },
+    {
+      "text": "Rabbi ywafkik wahna mak fima fih alkhair lbizerte en premier lieu wlitounis inchalla",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.00014958743122406304
+    },
+    {
+      "text": "ken jet kourza rahi metkhdemech fe tv b 800 d chhar ken 3andha jensia rahi mouch fe tounes ken jet 9arya rahi ta3ref tahki",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.005561237223446369
+    },
+    {
+      "text": "السياسة #الشرعية التي يعمل بها #السلفيون في بلاد #الحرمين مزورة ومكذوبة على #الاسلام وان صفق لها كبار #العلماء واتحدى في ذلك",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.00045591112575493753
+    },
+    {
+      "text": "محاولات مستمرة مقيتة منذ أول يوم للالتفاف حول ثورة الشعب المصداقية اليوم على المحك",
+      "source": "astd",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.9978700876235962
+    },
+    {
+      "text": "غضب اعلام العار ممن سخروا من هزيمة مصر من غانا حتى لا تكون فرصة لتلميع سيسي والانقلاب رغم ان من سخروا لم يضروا",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0006836332613602281
+    },
+    {
+      "text": "اتهام الاخوان لكل من يخالفهم انهم فلول سيدفع الناس لان يكونوا فلول بالعندالثوار ارتكبوا هذه الغلطة من قبل",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 1.4219867807696573e-05
+    },
+    {
+      "text": "wsa5 moselminnn haha",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.3815416097640991
+    },
+    {
+      "text": "الراجل بتاع الامن بينف بمعدل نفتين كل ٧ دقايق فتحنا الشبابيك عشان السقعة راحت واشتكينا مراراً وتكراراً ليه عموم الشعب معفن #…",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.43310225009918213
+    },
+    {
+      "text": "betbe3a bech tgoul makech nedem ama fi 9albek ndemet barcha w kena yerje3 bik el wa9et ya matebki dmou3 ya si 3imed amrek",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.20059020817279816
+    },
+    {
+      "text": "khalil chammam hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9972689747810364
+    },
+    {
+      "text": "أنتم كذابون وقتلة يسقط حكم العسكر هتاف رج قاعة جامعة سواس عندما بدأ النبوى الذى أوفده الانقلاب لتحسين صورته فى لندن وطردوه من القاعة",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 5.437350773718208e-05
+    },
+    {
+      "text": "الاشتراك في الاستفتاء البائس اعتراف بشرعيته كل ما فعله مرسي باطل وغير شرعي ولا استبعد على الاخوان تزوير النتائج أنا مع المقاطعة الشاملة",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0005255076684989035
+    },
+    {
+      "text": "الأسواني: لقد أثبت مرسي أن الاسلام الحقيقي العظيم الذى نعتنقه ونعتز به يختلف الى حد التناقض مع المقال كاملاً >> …",
+      "source": "astd",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.5689141154289246
+    },
+    {
+      "text": "#الملعب | إيهاب عبدالله رئيس نادي #دمنهور:فريق الكرة بالنادي يعتمد على مجموعة من اللاعبين صغار السن ونأمل تحقيق نتائج طيبة الفترة المفبلة",
+      "source": "astd",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.9525420069694519
+    },
+    {
+      "text": "3asba lkol w7id taraji w wild l9a7ba ychidli zebyy",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 1.4749231922905892e-05
+    },
+    {
+      "text": "mekina",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.05778354033827782
+    },
+    {
+      "text": "dali",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9999842643737793
+    },
+    {
+      "text": "yehsen y3tik 3asbe enti e3lemi miboune wtahane",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 2.835896157193929e-05
+    },
+    {
+      "text": "nantes ou",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.15868081152439117
+    },
+    {
+      "text": "mahlek marwa",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9979433417320251
+    },
+    {
+      "text": "yalum rabi",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9999517202377319
+    },
+    {
+      "text": "nchalah rabi yajma3ni bali nhabo wnghaniha fi 3arsi wnachtah ya rabi ha9a9li omniyti",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9979876279830933
+    },
+    {
+      "text": "تذكرنا النبيل مصطفى نبيل كاتبنا الكبير وهو حي يرزق ونتمنى أن يتذكره باحثو الإعلام بعد موتهرحمه الله",
+      "source": "astd",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9776310324668884
+    },
+    {
+      "text": "meriem dz rit maho",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.9951011538505554
+    },
+    {
+      "text": "فعاليات توزيع البورشور أمام المساجد و التوقيعات كانت رائعة و التجاوب كان استثنائيا سيتم رفع الصور بعد قليل",
+      "source": "astd",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.0002943654835689813
+    },
+    {
+      "text": "testahel rabi tah fik w hakka c la punition de dieu 3al akel roba elli labestha",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0013915024464949965
+    },
+    {
+      "text": "\"88%\" من قضايا الابتزاز في السعودية سببها مقاطع وصور البنات #الجوف #دومة #القريات #سكاكا #سكاكا_ال…",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 3.0809958843747154e-05
+    },
+    {
+      "text": "inchallah nawfel kif jeee yor9od thamirou maanbouch appart hiya rabi yehdi",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.06719882041215897
+    },
+    {
+      "text": "hhhh fech te7kou ya5i",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 1.8256612747791223e-05
+    },
+    {
+      "text": "اقتحام السفارة مش سلمي",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0010563571704551578
+    },
+    {
+      "text": "يوم الوفاء للرئيس؟! مين وفاء دي؟ مش واخد بالي",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.00010304354509571567
+    },
+    {
+      "text": "hhhhhhh makch 5ir menou ya si zebii",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0006858736160211265
+    },
+    {
+      "text": "نزلنا نأييدك ومفيش حاجة اتغيرت وبقينا مسخة للعالم …",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 3.440395084908232e-05
+    },
+    {
+      "text": "وطبعاً لما الداخلية تحتل المدارس لتهاجم الشعب بالموليتوف والرخام ويكسروا عفش المدرسة عشان يحدفوه على الناس كده الدولة هيبة ونحس بأمان",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0006366066518239677
+    },
+    {
+      "text": "#يوسف_الحسيني يتلقى تهديدات بالقتل من الإرهابي أبو سمرةازاي وليه الناس دي متسابة كده مش بيتحقق معها …",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 1.5614990843459964e-05
+    },
+    {
+      "text": "imen della tarajii qahbaa",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.5946085453033447
+    },
+    {
+      "text": "78 ثورة طبعاً وسيبك من كذب الإخوان والفلول",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0002802977978717536
+    },
+    {
+      "text": "tfuuuuu 9a7abbbbbbb",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.004758696537464857
+    },
+    {
+      "text": "ti wejhek kil terma w 3amla ro7ek mezyena ya zabe8",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 1.2643451555049978e-05
+    },
+    {
+      "text": "fi tounes e5dem marra m3a fehri twelli star",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.9996813535690308
+    },
+    {
+      "text": "أغلب مذيعي قنوات العار تحولوا الى اجهزة تسجيل لاذاعة الاخبار والاراء والتعليمات التى يتلقوها من الانقلاب موديلات",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0001384107890771702
+    },
+    {
+      "text": "انا مستعد للقيام بأي دور لخدمة الوطن حفاظا على التضحية التى قدمها الشهداء وحماية لمطالب الثورة",
+      "source": "astd",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.045850690454244614
+    },
+    {
+      "text": "djaya 3ryana",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.14529818296432495
+    },
+    {
+      "text": "اي أمرأة تصنع الحب والايثار والاهتمام والعطف والحنان مؤهلة ان تصبح أم مثالية حتى لو كانت مارلين مونرو! #فيفي_عبده_الام_المثالية",
+      "source": "astd",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9869816899299622
+    },
+    {
+      "text": "belehi eli ychouf comentaire ya3mel abonnement chaine jdida w nchalah bech nhabet feha barcha vediowet tout ce qui est info w design web",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9919562339782715
+    },
+    {
+      "text": "لو كل #زملكاوى/ه قعدو يشتمو فـ #ميدو واللعيبة أنا مقدر ظرفكو ماشى وأحب أقولكو عندك 21 فريق تانى ممكن تشجعهم يا كــمك بس متشتمش #الزمالك :/",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.15610747039318085
+    },
+    {
+      "text": "Inchla bitwfi9 linas il kol wrabi naja7hom",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9920967817306519
+    },
+    {
+      "text": "hhhhhh walah 9olt il7a9",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9998887777328491
+    },
+    {
+      "text": "inti wel 8onya zouz 3al ma7lkom hh",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 6.564899376826361e-05
+    },
+    {
+      "text": "mshny lfirst",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.0003177059115841985
+    },
+    {
+      "text": "من تدليس الاخوان قولهم ان مرسي المعزول ليس مسئولا عن جرائم الشرطة التى تتبعه بنفس المنطق فان مبارك ليس مسئولا عن جرائم العادلي الا تخجلون",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 3.0117165806586854e-05
+    },
+    {
+      "text": "Bravo",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9999961853027344
+    },
+    {
+      "text": "ya 3an bou siyasa el bech ta3mel fi tunis haka brabi sayibou tunis kif te9smou fih wallah 7ram 3likom pfffffffffffff",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0018523847684264183
+    },
+    {
+      "text": "nchalh labes chamleeltlk chtkaraha makhyb mant9eek",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.024919215589761734
+    },
+    {
+      "text": "waaaw",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.00014815993199590594
+    },
+    {
+      "text": "الصورة تتحدث عن نفسها #مصر #الداخلية_بلطجية #حريه #محمد_محمود #جرافيتي",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.005250297486782074
+    },
+    {
+      "text": "احرق دم الاخوان و ادبح بدل الخروف اثنين و انصر الغلبان",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 1.0502104487386532e-05
+    },
+    {
+      "text": "hhhhhh ya a5i 7ess chwayaa",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.004424454644322395
+    },
+    {
+      "text": "ena sada9tk chouf m3ahom hhhhhhh zah louvet el jasad tbarhen Ã©li enti tekteb rabi yehdi point",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 9.209600648318883e-06
+    },
+    {
+      "text": "كانت فين الروح الحلوة دي أيام زمان نص مليون فرق في الفولورز فعلا بيغيروا الإنسان متشكرين يا مبهج الجماهير",
+      "source": "astd",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.004556295461952686
+    },
+    {
+      "text": "konty dweeya",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.8639119863510132
+    },
+    {
+      "text": "hhh le enty men wejhek thaher fik kont tahan ken kalmk 3imed 9alk o5tk lila bch ta3meli mar9et chfeyef rak b3ath omek m3aha renforce",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 3.729456147993915e-05
+    },
+    {
+      "text": "berlin boult fiha kablik ya mnaiek",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.015679072588682175
+    },
+    {
+      "text": "ya tahana etew",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.000498682027682662
+    },
+    {
+      "text": "3ejbetnii 3al le5eer 3 bravoo nfooort",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.5668142437934875
+    },
+    {
+      "text": "أمراض السياسة حين تؤلم شخصيا",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.03001723811030388
+    },
+    {
+      "text": "لابد من التوجيه التحيه الى حزب البناء و التنميه ( الجماعه الاسلاميه ) الذى تنازل عن نصيبه فى التاسيسيه من اجل احداث ال",
+      "source": "astd",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 9.517202852293849e-05
+    },
+    {
+      "text": "اللي يشوفك يتمنى يكون مثلك واللي يعرفك يحترمك ويحبك واللي يسمع عنك يتمنى يقابلك ! #حاول",
+      "source": "astd",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9996141195297241
+    },
+    {
+      "text": "Chmch isir fi sfax",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.05731898546218872
+    },
+    {
+      "text": "a7la marwa 3",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9838728308677673
+    },
+    {
+      "text": "شوف حجم التهليل والتكبير التهليل والتكبير لقتل رجل لم يصوب لك سلاحاً",
+      "source": "astd",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.8804036378860474
+    },
+    {
+      "text": "pfff miskina weld l7ram",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 6.277341981331119e-06
+    },
+    {
+      "text": "سنسمو على خلافاتنا السياسية والحزبية وسنعلى فقط المصلحة الوطنية ستنتصر ثورتنا وستكون مصر قوية بإذن الله",
+      "source": "astd",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.005465763621032238
+    },
+    {
+      "text": "mahleha",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.999996542930603
+    },
+    {
+      "text": "#حمزة_نمرة انساان :)",
+      "source": "astd",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.00010074271995108575
+    },
+    {
+      "text": "ken je fik el5ir lou ken fih la3youb sab3a rak w9eft m3ah aprÃ¨s tt rajlek nama enti wahda matahyech w monteuse et matÃ©rieliste",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 8.794816494628321e-06
+    },
+    {
+      "text": "chkoun 9bal 100 vu kifi",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9842817187309265
+    },
+    {
+      "text": "الوفاء الشهامة العفو قصة من روائع الحضارة الإسلامية - استمع لحلقة جديدة من حلقات بسمة أمل",
+      "source": "astd",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.00018033587548416108
+    },
+    {
+      "text": "bravo meriem bel7a9 mhech meziena w zid chou 9adeh 7atta maquillage",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.9990233182907104
+    },
+    {
+      "text": "tjydnlyfhlitzfourf",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.0004309561918489635
+    },
+    {
+      "text": "walah 3reftha 5dmo beha hia eli y3refha dima y9oulo behya much kif tÃ©lÃ© kalba ti enti l hayawen kalba kif bÃ©bÃ© ytraba",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 7.29900330043165e-06
+    },
+    {
+      "text": "yezibi mouch normal ma7la zabouromha chay5it zibi",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.9985572695732117
+    },
+    {
+      "text": "jabri motakaber",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0017935538198798895
+    },
+    {
+      "text": "3ish tunisi but ta3hm enhm ytawrou shway mn bledna ely hya bled phousphat.. w haba ta5tarlna shkun fl'barlamen ely ymathel dawla ta3na bsh yarta9ii bha mahysh mafya ray ifhmou lsh t'heboush zyada l'khoukm w wld bled'km ka hezb akhtarou 3iish tounsiw rayiss'ha 22 hawlou hta shway tkounou yed wahda bsh njmou net9admou w n3yshou b tharwet ely 3andna w ahna ma7roumin mnha",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0636742115020752
+    },
+    {
+      "text": "j aime e9bal manesma3 hmeta fi baya zardi coming bro oumour jediya",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.999708354473114
+    },
+    {
+      "text": "#محمد_رمضان و #السبكي: تهاوشوا مع بعض احسن عشان لا نشوفك في افلام زباله",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.007664361968636513
+    },
+    {
+      "text": "mon numéro 00213776306726 viber",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9987390637397766
+    },
+    {
+      "text": "? # #\" وجودكم يا شباب وغيرتكم علي بلدكم علي اختلاف افكاركم يملؤني بالتفاؤل",
+      "source": "astd",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9991361498832703
+    },
+    {
+      "text": "الدين ليس حرفة , ولا يصلح لأن يكون حرفة , ولا توجد في الإسلام وظيفه إسمها رجل دين ! #مصطفى_محمود",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.19943277537822723
+    },
+    {
+      "text": "المشكلة ان خطاب الاخوان لو عدوا من تلاتين ستة هو هو الخطاب الفاشي اللي شغال دلوقتي من الليبراليين",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 1.2637834515771829e-05
+    },
+    {
+      "text": "ومازال الأستاذ جمال عيد حتي الأن ولأكثر من ‏14‏ ساعة مابين قسم عابدين ونيابة عابدين دون اي سبب واضح إلا التكدير والإرهاب فقط",
+      "source": "astd",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.929163932800293
+    },
+    {
+      "text": "barcha fan",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9998562335968018
+    },
+    {
+      "text": "howa dekhel l habes ba3ed me nek 20 melyarr o enty bch y3adiwekk aala sigaro hahah mnaykin mte3 zebi",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 2.0038618458784185e-05
+    },
+    {
+      "text": "ma7lek ya bessem w karim tfat9ou",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9999227523803711
+    },
+    {
+      "text": "العبوات الناسفة والسيارات المفخخة مسرحيات هزلية عفا عليها الزمن ولم تعد تؤثر على الرأي العام نقول للسيسي كان المالكي أش…",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 4.951341179548763e-05
+    },
+    {
+      "text": "#اعرفوهم #انقلاب_مصر #يسقط_حكم_العسكر #الداخلية_بلطجية #الحرية لنور الدين محمود 15سنة #الدقهلية طالب بالثانوي الأزهري",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.00027339355438016355
+    },
+    {
+      "text": "أدين بكل قوة العنف بكافة أشكاله وصوره ضد كل إنسان أيا كانت عقيدته أو انتماؤه قوتنا هي الحق وسلميتنا هي السبيل",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.004047727212309837
+    },
+    {
+      "text": "mahlaha elle est très spontanée",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9992257356643677
+    },
+    {
+      "text": "حملة شباب #ضد_النقطتين ، #ضد_النئطتين ، #ضد_النجطتين ، #ضد_النغطتين بجميع الألسن كي يفهم الجميع وسلامتكم #بكفي_حصار #اضبطوا_شركاء_المخلوع",
+      "source": "astd",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.9601089358329773
+    },
+    {
+      "text": "mamset zok omkom lkol",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 2.510291051294189e-05
+    },
+    {
+      "text": "عمرو موسي وسامح عاشور ومنى ذو الفقار فى صدارة لجنة الدستور البقاء لله فى ثورة 25 يناير",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0007390850805677474
+    },
+    {
+      "text": "كنت اكره القراءه و حولني الى مهوسه بها حولت البيت الي #معرض_الكتاب ممتنه لك جدا استاذي",
+      "source": "astd",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9983691573143005
+    },
+    {
+      "text": "allah yesam7ak 3 je ne peux pas arrêter de l écouter c une merveille",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9997922778129578
+    },
+    {
+      "text": "ساويرس مشغول بالبيزنس وانا والحمدلله لم اقترض من البنوك ولم انحن امام الهانم ولم اشتر اراضي مصر بسعر بخس لابيعها بملايين لا املك الا قلمي",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 2.0992743884562515e-05
+    },
+    {
+      "text": "بكري قبل مايستقيل خد معاه الميكروفون البيتبكري متن خد غرضه من المجلس",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 4.709974746219814e-05
+    },
+    {
+      "text": "ye meriem el botox may3abbiwch bih les rides",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.006974312011152506
+    },
+    {
+      "text": "#السيسي يلوم \"الخطاب الديني غير المرتبط بالعصر\" على ما لحق من ضرر بقطاع السياحة في #مصر #مرسي #الاخوان #السعودية #الامارا…",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 6.543036579387262e-05
+    },
+    {
+      "text": "شعب يعشق العبودية #اللى_رافضين_السيسى_رئيس_بيعملوا_فولوا_لبعض",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.002358208643272519
+    },
+    {
+      "text": "لدي رغبة عارمة في الانتقام لو جاءتني الفرصة سأكون اكثر شراسة منهم #اعترافات_ليلية",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0035090444143861532
+    },
+    {
+      "text": "yetnoumsou",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.000722460332326591
+    },
+    {
+      "text": "الشعب المصرى شعب متدين بطبعه -_- #كدبه_ابريل",
+      "source": "astd",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.9933273792266846
+    },
+    {
+      "text": "yahamla yagahba",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.30238673090934753
+    },
+    {
+      "text": "احناا الصوت ساعة لما تحبو الدنيا سكوت #كاريوكى",
+      "source": "astd",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9998043179512024
+    },
+    {
+      "text": "اختيار الدكتور عمرو خالد، ضمن أكثر 10 شخصيات تأثيرًا في العمل الاجتماعي في مصر لعام 2012",
+      "source": "astd",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9998801946640015
+    },
+    {
+      "text": "الحملة الشعبية لمكافحة الأفْورَة",
+      "source": "astd",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.6292933225631714
+    },
+    {
+      "text": "التليفزيون يعرض ميادين خالية اغلقها الجيش ويترك اربعين مليونا بلا تغطية درية شرف الدين فين مظاهرات الشعب اهوه",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 1.4443890904658474e-05
+    },
+    {
+      "text": "الارهاب لادين له ولا ارض #الارهاب سوس ينخر فى عظام الوطن وجب علينا جميعا محاربته",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 1.752116259012837e-05
+    },
+    {
+      "text": "مصر تواجه صعوبات شديدة لشراء الوقود مع سحب البنوك للغطاء الائتماني وفرض أقساط تأمينية عالية",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.44383084774017334
+    },
+    {
+      "text": "connais hypocrite",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.9987185001373291
+    },
+    {
+      "text": "hhhh that's fany",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.003168851602822542
+    },
+    {
+      "text": "ye5i wech ta3imlou",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9581961631774902
+    },
+    {
+      "text": "wallahi 5ritoulna f kifna chalaktouna bel ma9a7ba w lmanadher lemnayka 3lh brabbi dhaw9 lmon7at hal 9odwa ezaboura elli jebthelna tfiiiih 3l zok omkom fard fard",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0013007683446630836
+    },
+    {
+      "text": "اهالى #عزبة_النخل يفضحون #السيسى: حملته قالت لنا اعملوا توكيلات للسيسى وهن:",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 4.1136107029160485e-05
+    },
+    {
+      "text": "tfathel baba w tedalel zeda n npartie 1",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.009476576931774616
+    },
+    {
+      "text": "tawa hedhi tji miss la traba7 eli 7atha miss bnet 7oumty itirou biha w ma3andhesh thi9a f rou7ha w marzenha lham",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 7.566403655800968e-05
+    },
+    {
+      "text": "لو إستمر مرسي في سياسة العناد الفاشلة سيكون الفرق الوحيد بينه وبين المخلوع مبارك أنه لا يحب أن يقضي أجازته في شرم الشيخ، على الأقل حتى الآن",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.14386795461177826
+    },
+    {
+      "text": "دماغ الداخلية البايظة",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.00017164992459584028
+    },
+    {
+      "text": "الانقلاب يغلق مسجد النصر ب #رفح ومن اظلم ممن منع مساجد الله ان يذكر فيها اسمه وسعي فى خرابها انتظروا عقاب الله",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.011926709674298763
+    },
+    {
+      "text": "tunisie hhhhh fak you",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.9999231100082397
+    },
+    {
+      "text": "yaa bhimm yezzi m3dch t3ayr l3beddd yezzii mlbhemaa",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.00014669429219793528
+    },
+    {
+      "text": "clip ittir 3",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9999785423278809
+    },
+    {
+      "text": "القرداتي لو كان إخوان والقرد بتاعه مات الجماعة بتجيب له قرد إستبن (من المعصرة عدد اليوم)",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 2.504585609131027e-05
+    },
+    {
+      "text": "tsawir file5ir weldik yatla3 miboun hhhh",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 2.2857664589537308e-05
+    },
+    {
+      "text": "Kalitouna tewansa entom Ken bitaka tahrif ahmelou formatage kir wa argehou gebal 1956",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.015974899753928185
+    },
+    {
+      "text": "قذارة الانسان تكمن فى سكوته على وساخة ماحوله من اشخاص عن #حمدين_صباحى اتحدث",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 2.7659754778142087e-05
+    },
+    {
+      "text": "wejouh elou7 mayetfarej fikom ken eli mayous elguerd fi 3in omou 8zel",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.005061672069132328
+    },
+    {
+      "text": "قتل صحفيين ابرياء اعتقال وسجن صحفيين ظلما ترهيب صحفيين ومنعهم من عملهم حرية الصحافة ترقص على واحدة ونص",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 2.776361543510575e-05
+    },
+    {
+      "text": "hhhhhh orourou npaladiya hhhhh nhhh jeboo bedhabt hhhh",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.993756890296936
+    },
+    {
+      "text": "mala haw hbat el vidÃ©o bink w bin sami mala 9elet torbia fik w fih klem zayed",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 1.2343269190751016e-05
+    },
+    {
+      "text": "mala bassem bourjoulia",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9999911785125732
+    },
+    {
+      "text": "الدكتور #مصطفي_محمود بيشرح بطريقة بسيطة",
+      "source": "astd",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 4.082393570570275e-05
+    },
+    {
+      "text": "لمن كان يسأل عن عنوان #ديوان_شيبان الذي يقام فيه #درس_الاثنين #الفحيحيل قطعة 9 شارع المخفر #انشر #الكويت …",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0002892899210564792
+    },
+    {
+      "text": "ذهبت لأداء الصلاة وعدت فوجدت بعض المعلقين قد استعملوا أفحش البذاءات ضدي في رمضان لمجرد اننى اختلف معهم في الراى ما أبعدكم عن الاسلام",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.16699577867984772
+    },
+    {
+      "text": "سحر النوم والراحة مع #مصطفى_حسني ،، جميلة =)\"",
+      "source": "astd",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9999327659606934
+    },
+    {
+      "text": "m en a7sen les setkoms fi tounis",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9999022483825684
+    },
+    {
+      "text": "تعريص #برهامي ووساخة حزبه والدعوة السفهية بدأوا من يوم ما دعموا #أبو_الفتوح مش حاجة مستجدة !",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.00032488498254679143
+    },
+    {
+      "text": "إهداء إلى أمى الغاليه",
+      "source": "astd",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.7605599164962769
+    },
+    {
+      "text": "ilkolhom mahomech mta3 3ers o 5omejj",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0009962080512195826
+    },
+    {
+      "text": "عارفين يعني ايه للعدالة وجوه كثيرة!! يعني #كله_ماشي :(",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.00028351819491945207
+    },
+    {
+      "text": "ليس من الاسلام القتل والحرق واثارة الفزع والتعدي …",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.023832565173506737
+    },
+    {
+      "text": "ستظل ذكرى استشهاد البطل عبد المنعم رياض تخليدا لملحمة مضيئة من أنصع صفحات التاريخ المصرى ورمزا لبطولات معركة الاستنزاف تحية له فى ذكراه",
+      "source": "astd",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9997873902320862
+    },
+    {
+      "text": "#اطفال دول ولا مش اطفال ؟؟؟ظظ يابتوع #المدارس هههههههههههههههههههههههههههههههههههههههههههه",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 5.656553548760712e-05
+    },
+    {
+      "text": "مراسلنا من #الاسكندرية : #صدقى_صبحى : #القوات_المسلحة ستظل دائما #الدرع_الواقية لهذا #الشعب_العظيم",
+      "source": "astd",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 4.993885522708297e-05
+    },
+    {
+      "text": "lezemha cover acoustic",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9552157521247864
+    },
+    {
+      "text": "أخر خاطر قبل النوم: اكبر جريمة في حق الثورة وحق مصر هو ان نحرم انفسنا من الفرصة الحقيقية التي دفع شهداء الثورة بأرواحهم من اجلهاو مازالوا",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 2.856892388081178e-05
+    },
+    {
+      "text": "انت الوحيد اللي قلبي يبتسم لحكيك من جماله",
+      "source": "astd",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9981923699378967
+    },
+    {
+      "text": "سيصبح 6 أكتوبر يوما للعار وليس لذكري الإنتصار #كلام_و_كلام #يوسف_الحسيني #السادة_المحترمون …",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.000284954730886966
+    },
+    {
+      "text": "mortha bommek hhhhhhhhh",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.5331994891166687
+    },
+    {
+      "text": "3lawah yhawas hada wach dakhlo fnas pffffffffff",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 2.061311897705309e-05
+    },
+    {
+      "text": "يوم 7/7، يوم هام في مشروع (العلم قوة) وهدفه جذب وتسكين 100 ألف أمي داخل الفصول، في يوم واحد، عن طريق 10 ألاف",
+      "source": "astd",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.014214652590453625
+    },
+    {
+      "text": "enfin kkinaa haja tosleh bravo",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9999629259109497
+    },
+    {
+      "text": "بنساعد أي حد عاوز الخير للغير خيرنا هيعرضلك كل الخير إللي ممكن تعمله و يوصلك بكل المبادرات و الجمعيات #مب",
+      "source": "astd",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.0003319871611893177
+    },
+    {
+      "text": "hhhhhhhhhhhhhhhhhhhhhhh bravou faysil",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9982970356941223
+    },
+    {
+      "text": "masta",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 4.319694198784418e-06
+    },
+    {
+      "text": "من يريد ان يقدم لوطنة سىء لا ينشغل بالدفاع أو إيذاء الآخرين أبو الفتوح يتحدث الآن #",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.009184653870761395
+    },
+    {
+      "text": "#الاخوان_جماعة_ارهابية يجب التضييق على اخوان الخليج فهم اذناب للتنظيم الدولي للاخوان ولا يقلون خطوره عن اخوان مصر",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.00019441790936980397
+    },
+    {
+      "text": "khedma tayara barcha bravooooo",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.999993085861206
+    },
+    {
+      "text": "si taybe ja3ba imed trabelssi 7atmek winti makche rajel sidna rabi w na7na a3bedo",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 8.635451376903802e-05
+    },
+    {
+      "text": "pro lol ana ma9oltich hika manich nchaje3 3al 3re w kol 9olit famech 7atta bacher ya3ref 3ala ro7ou 9rib min rabi wela la 9ad mata3mil fil dinya hadhi dima wa7ed y7is ro7ou m9aser fi 7a9 rabi w zid chkounik inty wela hiya bech to7kom 3ala 2insen houwa mouch 9rib min rabi wela 9rib ken rabi yi3lim w hiya 7ora fi ro7a ken 9alit rabi yihdeha 5ir wakahaw mouch to7kom 3leha winty mata3ref 3leha chy na3ref chkoun dima y3arri w kol ama tasaraoufatou w a5la9ou machalah 3leha willi 3emla feha ro7a middenya a5la9ha matji chy donc mato7komech bil madhaher rabi ya3ref kol 2insen chnawa fi da5lou 7ram 3likom to7kmou 3ela 3abd kima hika",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.00021077592100482434
+    },
+    {
+      "text": "raakk toop dz annaba",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9990448355674744
+    },
+    {
+      "text": "thbeul belhaaaak bravo",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9999817609786987
+    },
+    {
+      "text": "آن الأوان ترحلي يادولة العكاكين",
+      "source": "astd",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.9964417815208435
+    },
+    {
+      "text": "3ndh hag meriam el 7ag mch miss le 3al9a bel zen w maquillage zad al marmtha shih al tha9fa w taille mais y kwayti hta lwajeh 3ndk madgoli fih howa Ã©li la5s miss important wajhek pasporek kima dgol sahbti",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 1.081113350664964e-05
+    },
+    {
+      "text": "__ #خلق_جميل احترام اي انسان فقط لأنه انسان مهما كانت ديانته",
+      "source": "astd",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.8185656070709229
+    },
+    {
+      "text": "40 malyoun rmÃ©hom fel smÃ© c normal mademou mou9awel 9aleb 5ademtou yo5lsou fi 20 dt fel nhar",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.00022712000645697117
+    },
+    {
+      "text": "tk ammiiinn ya rabbi",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9791065454483032
+    },
+    {
+      "text": "فى #عظمتك ملقتش كتييييير #بتكسب و تفرح #الملايين #الاهلى",
+      "source": "astd",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.912524938583374
+    },
+    {
+      "text": "j aime men 9bal manesma3ha top as always",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9999668598175049
+    },
+    {
+      "text": "تبا لك #مارك -_-",
+      "source": "astd",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.7253462672233582
+    },
+    {
+      "text": "نفسي حد يغنيلى اغنية #اهواك #عبدالحليم_حافظ فرحه برده :))) #حلم",
+      "source": "astd",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.031196676194667816
+    },
+    {
+      "text": "yahtek nam dahra kokha kedb heki banqa etkamelha flous flous yatihha falous yegbolha namha",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0004168402520008385
+    },
+    {
+      "text": "مبرووووك ل#سواريز فاز بجائزة #أوسكار بعد آدائه الرائع في عدت #أفلام !",
+      "source": "astd",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.786805272102356
+    },
+    {
+      "text": "chouuf fdhy7kom w cheba saba7 mta3kom w mthliyin w cheb manar w w w w 5onarkom kbir ya",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.041390735656023026
+    },
+    {
+      "text": "#يانبى سلام عليك #ماهر زين",
+      "source": "astd",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.7485154271125793
+    },
+    {
+      "text": "إمام مسجد سيدي جابر طلع علي المنبر و استقال و قال الأوقاف عايزاني بالعافية اوجه الناس لتأييد قرارات الرئيس في الخطبة",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 2.5404404368600808e-05
+    },
+    {
+      "text": "Rabbi m3ak cousin",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9783920049667358
+    },
+    {
+      "text": "نعم انه #خالد_بن_الوليد رضي الله عنه يا من يفتخر ب #هتلر",
+      "source": "astd",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.20468316972255707
+    },
+    {
+      "text": "بيان الجيش واضح ولا مجال للحديث عن انقلاب عسكري إلا من كذابي الإخوانمرسي استهان بشعبه وقرر أن يكون رئيسا لعشيرته فقط فأسقطه الشعب",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0002482530544511974
+    },
+    {
+      "text": "ما يحدث من الشرطة العسكرية ضد المتظاهرين السلميين غير مقبول ولا يمكن السماح به في مصر الثورة إهانة فى مصري هي إهانة للشعب المصري كله",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 1.0673408723960165e-05
+    },
+    {
+      "text": "fa7la w lelet nsa bravo",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9999392032623291
+    },
+    {
+      "text": "Bittawfi9 Olfette",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.020609593018889427
+    },
+    {
+      "text": "أرفض تكليف أي مسئول من الفترة الإنتقامية السابقة",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 1.652527498663403e-05
+    },
+    {
+      "text": "ممكن رئيس لسه جايب 51? من الأصوات في الإعادة ضد فل عليه بلاغات ممكن فجأة يلاقي 90? من نفس الشعب مؤيدين لديكتاتوريته؟",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.108357734978199
+    },
+    {
+      "text": "وفشلت #ثورة_الانترنت زي ما فشلت ثورات كتير",
+      "source": "astd",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.9990267753601074
+    },
+    {
+      "text": "ya manal rak asla",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.547157347202301
+    },
+    {
+      "text": "الشهيد بيموت مرة واحدة و المعتقل بيموت كل يوم ,,, اللهم فك أسراهم #انا_مش_رقم",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0005370383150875568
+    },
+    {
+      "text": "khali lrajel yahki walahi latji sahafi yeser ya samir bhim l basics taa sahafi ma aandeksh",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0008690054528415203
+    },
+    {
+      "text": "merym kalba mahich mra met3jebnich",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.15690630674362183
+    },
+    {
+      "text": "klemha s7i7 matist7a9ich inha tkoun mis",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.8764349818229675
+    },
+    {
+      "text": "mahlekeum oumayma et lobna tayara inchallah inchoufoukeum fi khedma toutes les deux sa sera une réussite",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9999316930770874
+    },
+    {
+      "text": "مثلهم مثل أنصار مبارك وأنصار كل مستبد يتصورون مشكلتهم مع الكتاب والإعلاميين ثم يفاجأون أن مشكلتهم مع الواقع الذي امتلأ بالمظلومين والمحبطين",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0005705102812498808
+    },
+    {
+      "text": "أعتقال الناشط اليساري هيثم محمدين يكشف بوضوح أن العسكر يستهدف المد الثوري أي كان لونه أو شكله أو إنتماءه وأن …",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.03070984035730362
+    },
+    {
+      "text": "بلغني اليوم أن شركة مصر للطيران رفضت عرض فيلم الشتا اللي فات على متن طائراتها وذلك لأنه يتحدث عن الثورة لو لم يكن من أبلغني أخطأ فهذا عار",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0009065410704351962
+    },
+    {
+      "text": "yna3enzabour omek w om omek",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 1.2552253792819101e-05
+    },
+    {
+      "text": "سمعتها كتير بس اول مرة احسها وافهمها وعرف انها حلوه اووى كدا اغنية #شيرين انا كلى ملكك",
+      "source": "astd",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.6301524639129639
+    },
+    {
+      "text": "ya zibi ala tounis",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 6.935742021596525e-06
+    },
+    {
+      "text": "hhhhhh malla hatem",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 4.01417855755426e-05
+    },
+    {
+      "text": "انقلاب ضد الاسلام أغلقوا القنوات الإسلامية وفتحوا القنوات الإباحية ويجدون من يصفق لهم ويهتف لسيسي",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 1.0996473974955734e-05
+    },
+    {
+      "text": "الانتخابات البرلمانية القادمة محطة كبرى، فإما تقارب بيننا وبين الدولة المدنية بمعانيها غير العسكرية وغير الدينية أو تباعد بيننا وبينها",
+      "source": "astd",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.03611191362142563
+    },
+    {
+      "text": "achkik lemine kadem",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.8202885389328003
+    },
+    {
+      "text": "ذكرى استعادة #سيناء ستمثل عيدا للعسكرية والدبلوماسية المصرية",
+      "source": "astd",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9582223296165466
+    },
+    {
+      "text": "om makka samahni mme ou rani metrobbi ou notlob essmeh ki noghlot",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9954654574394226
+    },
+    {
+      "text": "moch ken 7abit omek 5ir ya felka",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 6.397910055966349e-06
+    },
+    {
+      "text": "و #السيسي حارب #الارهاب عشان كده بتحصل تفجيرات , حسبنا الله ونعم الوكيل",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 7.841448677936569e-05
+    },
+    {
+      "text": "لا أعرف لم يعرضون المبالغ على الطفل #فيصل_الغامدي لإغراءه ببيع هدية #الملك ألا يدركوا أنها لا تباع ولا ترد خاصة أنها جاءت من والد الجميع",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.00017046643188223243
+    },
+    {
+      "text": "nikik",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0008224642951972783
+    },
+    {
+      "text": "\"مرحاض\" مصطفى بكرى في جريدة الوطن: \"طنطاوى قال لى: \"العسكرى\" كان مجتمعاً لمتابعة نتيجة الرئاسة ودخلت الحمام فخرجت لأجد مرسى رئيساً\"",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0003965391078963876
+    },
+    {
+      "text": "enaaa wlhh mn3rfhaaa",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.5007111430168152
+    },
+    {
+      "text": "leenet allaho alikom ezouz",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.9998906850814819
+    },
+    {
+      "text": "brabi fi thour martek kadeh srafet",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0006695865304209292
+    },
+    {
+      "text": "stahfulah nahna nlahsou fihom w homa yakrouna",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0037968535907566547
+    },
+    {
+      "text": "Kouya madabina aktar wodo7 ranah maldo8ine Mel legdem nafess le klam galoh Marah lifatet gabes ma3adech ta7mal aktar men heka",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.006135527044534683
+    },
+    {
+      "text": "ben mohamed ye5i makch newi t7chem w t9ader omek li rabetek fele5er tla3telha anzassa 5amja najem na3ref chkoun li 5al9ek rabi wala 5arya me toilette",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 9.344868885818869e-05
+    },
+    {
+      "text": "2050 لا يا سيدي كنت موجود وهذا أكبر دليل أن هؤلاء المسلحين من داعمي الإخوان اللي كفرونا وهاجمونا في كل مكان ساعتها",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 1.2482788406487089e-05
+    },
+    {
+      "text": "enti elbeb wena wlfala hlouwa hhhhhhh",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.001106647658161819
+    },
+    {
+      "text": "كلام أم الشهيد محمد مصطفى بيجيب من الآخر: مرسي كذب في وعوده",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.02391970530152321
+    },
+    {
+      "text": "دعلاء الأسواني: هل حدث من قبل في نظام ديمقراطي ان سحب شعب الثقة من رئيسه المنتخب ؟! >> …",
+      "source": "astd",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.9860860109329224
+    },
+    {
+      "text": "واحشني قوي و انا مقصر معاك عندك حق :) كلم شادي و الشباب و خلينا نتقابل يوم الجمعة و العشاء عليا",
+      "source": "astd",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.3520893156528473
+    },
+    {
+      "text": "bientôt les 3m vues je l écoute en boucle jour et nuit ahssen ghneya tounsia",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9999368190765381
+    },
+    {
+      "text": "9adeh ya7chi fih eli m3ya j'aime",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 5.464521746034734e-05
+    },
+    {
+      "text": "معنى هام جداً نحتاجه بشدة في هذه الأيام في بلادنا",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.49623963236808777
+    },
+    {
+      "text": "bravo bessem",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9999966621398926
+    },
+    {
+      "text": "ya7chi fih",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 7.4595473051886074e-06
+    },
+    {
+      "text": "Na3ref fahoum 7ad sur adhouma men jendouba ?????",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.02116076834499836
+    },
+    {
+      "text": "el3assba lejm3t etrjii",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.3799820840358734
+    },
+    {
+      "text": "لا يوجد دم إخواني وآخر معارض ومتمرد، فقط دم مصري، نبذ العنف ضرورة والسلمية مسئولية وطنية وإنسانية، أنعي الشهداء",
+      "source": "astd",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.0002071442868327722
+    },
+    {
+      "text": "Win salle de fête fatma svp",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.6695325374603271
+    },
+    {
+      "text": "maryam inti ichkounik wichtaamil fil tele waktech tlaat itkoul inti azyen min lobna hedi majibtich fiha ala akal sakar fomik noooooooooooooof minik yesir",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.00020856685296166688
+    },
+    {
+      "text": "mela chnawa tha9afa sidi khouya",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.07170888781547546
+    },
+    {
+      "text": "brabi lgonya mta3 klay wach ismha",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.5811441540718079
+    },
+    {
+      "text": "nchalh rabbi yorz9k bjeh sidna mohamed",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.11576153337955475
+    },
+    {
+      "text": "love it formidable comme d hab bayrim o fahmi",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9995798468589783
+    },
+    {
+      "text": "_ يسعدني أن المرة الوحيدة التي سأظهره فيها في رمضان ستكون مع الأستاذ",
+      "source": "astd",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.6160467267036438
+    },
+    {
+      "text": "عادي أشوف بنت حاطه بس مو عادي أشوف صبي حاط #استرجل #بطيت_جبدي #جربت_العقال",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.000946532585658133
+    },
+    {
+      "text": "ye l ferjeni sessi ye ma3loul",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.8576754331588745
+    },
+    {
+      "text": "mala ja3four ken 3ejbouh ya7at",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 5.236775177763775e-05
+    },
+    {
+      "text": "vraiment tfata9 bravo 3 haw l fann",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9999959468841553
+    },
+    {
+      "text": "من صكوك جمال مبارك إلى صكوك الإخوان، تعددت الصكوك والقفا واحد",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0007189959287643433
+    },
+    {
+      "text": "المؤامرة الحقيقية على مصر هي إعادة إنتاج الاستبداد بإجراءات متسارعة، الآن ينقل نائب عام عينه الرئيس مستشارا جليلا تعسفيا لرفضه احتجاز أبرياء",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.00031332357320934534
+    },
+    {
+      "text": "رحم الله الحاضر الغائب أيقونة النضال الفلسطينى محمود درويش ، تحية ودعاء فى ذكراه",
+      "source": "astd",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.999955415725708
+    },
+    {
+      "text": "maryem ya mridha a3lch heka tamthil tkbet sa3dha",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.007985863834619522
+    },
+    {
+      "text": "bled chey5a feha ken l 97ab wel mwabna",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0007973683532327414
+    },
+    {
+      "text": "التطبيع احدي المحرمات الوطنية التي اتفقت عليها كل القوي الوطنية و لا يجوز لأي حزب أو جماعة إجازته تحت أي مبررات أو ذرائع",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 2.1296782506396994e-05
+    },
+    {
+      "text": "لاجديد ! فجمهور #شبكة_المجد يملكون من الوفاء والولاء ما تعجز عنه حروف الشكر والثناء مبادرة #بادرة_مجداوية لا نملك نحوها …",
+      "source": "astd",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.5361767411231995
+    },
+    {
+      "text": "ننعي الي الانسانية رمزا متألقا للنضال في سبيل الحرية والنهضة والكرامة الانسانية القائدوالمجاهدوالمفكر العربي احمد بن بيللا زعيم ثورة الجزائر",
+      "source": "astd",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9809020757675171
+    },
+    {
+      "text": "jabriya 7alloulha sormha barcha wmalla sketch yfatte9 bel lemsata",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.023348769173026085
+    },
+    {
+      "text": "pablo 3asba fi sorm omik el97ba ili 7let zbourha ou habetet miboun ihded fi bent ness bzbo layth tfffffffffh",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0001447479153284803
+    },
+    {
+      "text": "عودة جماعة الإخوان إلى الحياة السياسية بنفس وضعها السابق مستحيلة والطرمخة على جرائم الماضي لن تجعلنا نتقدم شبرا",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0018870761850848794
+    },
+    {
+      "text": "ya ja3four je t adore",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.21771340072155
+    },
+    {
+      "text": "merci 3al ghneya el mezyena hathi vraiment merciiii 3",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9997773766517639
+    },
+    {
+      "text": "bellehi ossket neyek hek lebs tarbucha bitha barra i khdem neyek hasba hla sokommek chehwetha mteh zibi wessekhtuh lkoran lmarek likifek bravo bin hothman wehed massek hram tughed meh helmrith heywen natik",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.9908390641212463
+    },
+    {
+      "text": "ولو بتقولوا أن أمن البلد هيتححق بعيد عن الحقوق الأقتصادية والأجتماعية تبقوا واهمين،،~ #يوسف_الحسينى",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0277460478246212
+    },
+    {
+      "text": "#مش_ساكتة عشان الناس #مش_ساكتة عشان ده حقى #مش_ساكتة عشان مش غلطى #مش_ساكتة عشان انتى اقوى من المتحرش",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0031747075263410807
+    },
+    {
+      "text": "ابو الفتوح علي التحرير الان حوار قوي جدا #",
+      "source": "astd",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9988848567008972
+    },
+    {
+      "text": "un grand bravo",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9999964237213135
+    },
+    {
+      "text": "عبر الناس داخل الكاتدرائية عن مشاعرهم بحرقة بعد قتل ابناءهم و بسبب التغطية الأعلامية الرسمية المخزية",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 1.6375972336390987e-05
+    },
+    {
+      "text": "_2012 غلط شوف الاعلام بتاعهم بيمسكوا في اي حاجة حتى لو تافهة",
+      "source": "astd",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.9988560676574707
+    },
+    {
+      "text": "73 الله يبارك فيك الحمدلله شدو الرحال من لندن الى ليفربول كانو واثقين خلفهم العظيم مورينهو #صيعري #صحافه #اعلام",
+      "source": "astd",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9157745242118835
+    },
+    {
+      "text": "ili yheb choufli hal ydayer jem",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9994437098503113
+    },
+    {
+      "text": "ahmed sa tour meskine faktlou blastou",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.058892540633678436
+    },
+    {
+      "text": "rabi yhnik",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9761582612991333
+    },
+    {
+      "text": "خرجت النهارده لقيت كل الشوارع وكل الحيطان عليها هاشتاج #انتخبوا_البرص :) لا وحاجات تانيه ألعن من البرص والانقح",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 3.882666351273656e-05
+    },
+    {
+      "text": "تحية لجميع النساء في #يوم_المرأة_العالمي نحتفي بالمرأة كل يوم أماً وبنتاً وأختاً ورفيقة درب وحياة وصانعة أمم",
+      "source": "astd",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9999090433120728
+    },
+    {
+      "text": "éli y7ébe rabi y7ote lake",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.93589848279953
+    },
+    {
+      "text": "ادعوكم لقراءة مقالة رائعة كتبها آصاحبي محمد يسري سلامة من ٩شهورعن مغبة شيطنة الميدان من اباخوان والتي ستنقلب عليهم",
+      "source": "astd",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.21144986152648926
+    },
+    {
+      "text": "mahlas zinhoms",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.012638128362596035
+    },
+    {
+      "text": "#عاملان إثنان يتجاذبان #الجنان : #الحزن و #السرور على أن قطرة #حزن في عمقها توازي #بحر #سرور في اتساعه - #مي_زيادة",
+      "source": "astd",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.6764624118804932
+    },
+    {
+      "text": "masrou9a",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0001870327687356621
+    },
+    {
+      "text": "5asithom kene dho7k ibakiwwwwwww",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.00012616321328096092
+    },
+    {
+      "text": "شفيق مين ده مش هيجيب أصوات عيلته وبعدين #فسسسسسسس",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 7.48668608139269e-05
+    },
+    {
+      "text": "#خليك_مصدق إن فيه ثورة فى العالم قام بيها وزير دفاع ووزير داخلية !!!!!! #هبل_وهطل_شعب!!",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0006282919202931225
+    },
+    {
+      "text": "ya3tik 3asba ye si 3li hhhh",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 5.331033207767177e-06
+    },
+    {
+      "text": "hhhhh bravoo",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9999946355819702
+    },
+    {
+      "text": "#حاول_ماتبقاش الوالد اللى بيصاحب مية بنت في الاخر هتجوز واحده #استرجل بقي",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.018422864377498627
+    },
+    {
+      "text": "دستور لا يمر بموافقة ثلثين الشعب على الأقل وفقط بالأغلبية المطلقة يبشر بإنقسام الوطن والإطاحة بالإستقرار ولن يعمر",
+      "source": "astd",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.03635828197002411
+    },
+    {
+      "text": "الله يسامحه #حسني_مبارك اكبر غلطة عملها فينا كشعب هو كمية الجهل الرهيب اللي اتسبب فيه!!",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0029892923776060343
+    },
+    {
+      "text": "bik omha ghriba jabri bhim maya3rfch ya7ki 9alo si enti si zibi tji 3asba lik kadheb",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 2.813116770994384e-05
+    },
+    {
+      "text": "hihihihih",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.008747637271881104
+    },
+    {
+      "text": "Yaatik douda y'a naw inti ettayba w l behia.",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.36853545904159546
+    },
+    {
+      "text": "نصائح مهمة ورائعة لقروبات الواتس اب انشروها #رتويت #واتساب #السعودية #الكويت #قطر #درر",
+      "source": "astd",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 7.078613271005452e-05
+    },
+    {
+      "text": "j aime beaucoup sbou3i et j ai été très malheureuse quand il est mort",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9997814297676086
+    },
+    {
+      "text": "لابد من الإسراع بنقل الوعي الانتخابي للمواطنين، الكثير من الناس لا يعلمون القواعد للانتخابات وكيفية اختيار القائمة الحزبية والفردي",
+      "source": "astd",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.5055549740791321
+    },
+    {
+      "text": "ﻛﻞ عام و انتم بخير تعرفوا علي مظاهر فرحه عيد الفطر المبارك من خلال البوم صور ﻟﻴﻮﻡ العيد من جميع انحاء العالم",
+      "source": "astd",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9375929832458496
+    },
+    {
+      "text": "احنا اسكندرانية ونعجبوك",
+      "source": "astd",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.5730993151664734
+    },
+    {
+      "text": "الصلح خير قوم نتصالح #المشير",
+      "source": "astd",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9999622106552124
+    },
+    {
+      "text": "لجنة فاروق أبوزيد مثال صارخ لنظام يقوم على وأد الحريات سنكسر حاجز الخوف #",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0010857603047043085
+    },
+    {
+      "text": "barvo ya3tikom sa7a bon courage nhbekom",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9999513626098633
+    },
+    {
+      "text": "meriem abche3 whda",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.9998416900634766
+    },
+    {
+      "text": "_ الحمد لله في أسعد حالاتي إني شفت اليوم ده بيتحقق في أقل من سنة أنا كنت متخيل إنه هييجي بعد ماتمر كذا سنةربنا كريم",
+      "source": "astd",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.030369387939572334
+    },
+    {
+      "text": "hadi ghouniya ahlouwa bezaf au fi 2jour sama3eha 200 mara bravo berasmi chebaba barcha",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9857673645019531
+    },
+    {
+      "text": "اى دين او ملة اى رجولة او شهامة اى مهنة او مهمة تسمح لرجال بالمدافع يهاجمون نساء فى منازلهن للقبض عليهن ثم اتهامهن بحمل سلاح مصر اتهانت",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 4.985321356798522e-05
+    },
+    {
+      "text": "w ya3ttiiiiiiihhhhh",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.5721336007118225
+    },
+    {
+      "text": "الشعوب لا تنهض بالكلام والظواهر الصوتية لم ولن تحدث فارقا يذكر عبر التاريخ!",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 3.9987506170291454e-05
+    },
+    {
+      "text": "toooop",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.999995231628418
+    },
+    {
+      "text": "اللہم أجعل قلوبنا رقيقہ من خشيٺگ ، جميلہ بذگرڳ ، نقيہ بحبگ ! #مصطفى_حسني",
+      "source": "astd",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.9956087470054626
+    },
+    {
+      "text": "آمين من هنا للعشر الأواخر أنا في ديك الساعة يا جميل انت عارف محبتي واعجابي",
+      "source": "astd",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9898598790168762
+    },
+    {
+      "text": "aychinfi gtou",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0007448660326190293
+    },
+    {
+      "text": "بلغة الملاكمة الرئيس الشرعى أسقط الانقلاب بالضربة القاضية",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 1.898072696349118e-05
+    },
+    {
+      "text": "اسحبوا الوثيقة الدستورية المشوهة نريد لجنة محايدة تضع ميثاق شرف نلتف حوله جميعاًأولويتنا هى توحيد الصفوف وليس المزيد من الصدام والفوضى",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.03050089441239834
+    },
+    {
+      "text": "ben hassen kif kif",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.32466426491737366
+    },
+    {
+      "text": "faysel mouche normal hhhh",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.9999955892562866
+    },
+    {
+      "text": "ma7leha goneytou fawzi sama7ni yamma we e3derni",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9798771739006042
+    },
+    {
+      "text": "nebbkiou bine se9ine ommek hhhhhhhhhhh",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.00031024825875647366
+    },
+    {
+      "text": "Bellehi kifech ennajem ncontacti el coordinateur mtaa beja",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9608988165855408
+    },
+    {
+      "text": "zayid biliflouss itbi3ou himitkom mustawayet munhata 9alou dimo9ratiya hada issmou itghou3ir",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.001001911354251206
+    },
+    {
+      "text": "# تقريبا دي اكتر حاجة قريتها جسدت المذبحة اللي حصلت لاقرب ما يمكن #مذبحة_بورسعيد",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.013061056844890118
+    },
+    {
+      "text": "mala zal3a",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.034513067454099655
+    },
+    {
+      "text": "ma7leh wallah torbia w a5la9 yest7a9 kol 5ir w nouba berjoulia nestana fil part ii men taw w nchallah eli jay 5ir bonne continuation abdou",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.6893256306648254
+    },
+    {
+      "text": "bara zamer inti wayah",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.00010004521755035967
+    },
+    {
+      "text": "yeser samhni fil kilma zaboooura",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.9996477365493774
+    },
+    {
+      "text": "كما تهمنا #مصر تعنينا #دمشق وكما تُشقينا #غزة تقتلنا #بغداد وكما نحب #اليمن نخشى على #ليبيا أما #قطر فهي سيدة النهوض و…",
+      "source": "astd",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9996138215065002
+    },
+    {
+      "text": "hadi z3ayem yeser ta7an lol malla cha9nousse",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.00010251527419313788
+    },
+    {
+      "text": "chkon antoma",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.04304692894220352
+    },
+    {
+      "text": "بورك لك في المولود أدعو الله ان يجمع شمل الأسرة في بيتهم الطيب و يجعل من خالد نعم الإبن لنعم الأبوين #",
+      "source": "astd",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.5125827193260193
+    },
+    {
+      "text": "mouh mouh",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.5316828489303589
+    },
+    {
+      "text": "كل يوم يزداد ايماني ان ربي حبيبي معي يارب لك الحمد جميع الامور ميسره بكل حب",
+      "source": "astd",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9961497783660889
+    },
+    {
+      "text": "karim bassem migalo faysoul khawla ma7lekom nmout 3likom rabbi iwafa9kom wenchallah ta3mloulna fi romdhan sitcom m3a b3adhkom ma7lekom",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9999773502349854
+    },
+    {
+      "text": "عندما يكون طموح انسان أن يبوس البيادة او يجلس تحتها حتى لو باع كرامته وشرفه وأهله ثورة دى ولا انحطاط",
+      "source": "astd",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.8612954020500183
+    },
+    {
+      "text": "3andi se3a w eni nasma3 fel ghneya wn3awed chapeau bas lel klem",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9999849796295166
+    },
+    {
+      "text": "wini mgalou",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.022228067740797997
+    },
+    {
+      "text": "ناقوس خطر ينبغي أن يدق لدولة متراخية باتت مؤسساتها محدودة الفاعلية",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.01715099811553955
+    },
+    {
+      "text": "chibic ta7ki haka 3la tofla raho 7ata na7na na3rfo nsebo ama mtrobin a3lik",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.00013695601955987513
+    },
+    {
+      "text": "chbih me7medech rabi ki 93ad 7ay",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 6.705987470922992e-05
+    },
+    {
+      "text": "1 1 dislike ye bheyem",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 5.898257313674549e-06
+    },
+    {
+      "text": "أتذكر البرلمان الإسلامي الذي طالب بقتل الذين يتهجمون على وزارة الداخلية كما تدين تدان",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 4.5486791350413114e-05
+    },
+    {
+      "text": "للمعلم كتاب موجز وممتع عن التعليم الالكتروني #معرض_الكتاب #معرض_الرياض_للكتاب 2020 …",
+      "source": "astd",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.9991517066955566
+    },
+    {
+      "text": "ألغيت المسيرات للميادين الخطرة كالتحرير و رمسيس فإذا بهم يقتلون الأطفال بالرصاص الحي في عباس العقاد و يدهسونهم بالمدرعات …",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0005073269712738693
+    },
+    {
+      "text": "bravvvi",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9997057318687439
+    },
+    {
+      "text": "#اليوم_السافل : #الاخوان يحرضون على #اضراب_الاطباء !! #خالد_صلاح رمز السقالة",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 1.2919847904413473e-05
+    },
+    {
+      "text": "ken 3tit 100000000000 lifou9ara2 yezi izebi t7eb lmra t3ares 3morha 12 sna w dima ta7ki lkol ser9ouk",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.00013796842540614307
+    },
+    {
+      "text": "man fomk rabi",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9995502829551697
+    },
+    {
+      "text": "صحفي ألماني يروي تفاصيل ليلة مرعبة من التعذيب والإهانة بين المعتقلين المصريين في الأقسام والسجون",
+      "source": "astd",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 1.3409370694716927e-05
+    },
+    {
+      "text": "استشهاد جنود مصريين على الحدود بنيران صهيونية جريمة غير مقبولة دماء هؤلاء الشهداء تستدعى موقفا جادا حفاظا على كرامتنا وصيانة لحدودنا",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.00901420321315527
+    },
+    {
+      "text": "فالنسيا خيب ظننا للآن كان الدوري لنا لكن ضيعناه قدام اشبيلية والكلاسيكو قبله !! #قهر",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.016403840854763985
+    },
+    {
+      "text": "#سما_المصري زيطه وبالونه فاضحه للتغطيه علي امور اخري الالهاء",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0013347631320357323
+    },
+    {
+      "text": "يا أنصار شفيق الحكمالإجرامي للإخوان لا يعنى أبدا ان يحكمنا شفيق صبي مبارك اذا دعمتم شفيق فالاولى بكم تدعيم جمال مبارك لانهما واحد فكروا مرة",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0060715945437550545
+    },
+    {
+      "text": "1 فكرة المقالة حلوة وأسلوبك في توصيل الفكرة حلو كان ناقصها بس شوية أمثلة لتأكيد المعنىبس الله ينور عليك",
+      "source": "astd",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9629055857658386
+    },
+    {
+      "text": "ta7founa",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.18959680199623108
+    },
+    {
+      "text": "نحن ندفع الأمل فى عقول و قلوب المصريين",
+      "source": "astd",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9945725798606873
+    },
+    {
+      "text": "لولا الانقلاب لظل الجيش والشعب ايد واحده",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.004194487351924181
+    },
+    {
+      "text": "wech ta7chi fiyeh",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 4.7557354264426976e-05
+    },
+    {
+      "text": "Achref Chatteli behya jendouba xD",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.12000566720962524
+    },
+    {
+      "text": "علم ابنك القرآن وسوف يعلمه القرآن كل شي #علموا_أولادكم #علم",
+      "source": "astd",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9999616146087646
+    },
+    {
+      "text": "#توقف_الواتساب",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.08030184358358383
+    },
+    {
+      "text": "\"#أردوغان\" معادي للإسلام يقود \"دولة فاجرة وفاسقة\"",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.00057271309196949
+    },
+    {
+      "text": "hahahahhahahahhhhhhhhhaaaaahahaahahahhahahahhhahahahahahaahahahahgahaahahahaahhahahhhhhhh h hkn ahna bkina derbi a7na bakinekkom 58 derbi ya ta7foun",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.000730194675270468
+    },
+    {
+      "text": "خلينا العيال الصغيره تشرب سجاير #هننضف_لو",
+      "source": "astd",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.8593214154243469
+    },
+    {
+      "text": "o5tek lebess",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.6072033643722534
+    },
+    {
+      "text": "#الداخليه الفاشلين بتوع 50% وافقت على حضور جمهور فوق سن 29 سنه على #اﻻلتراس تركيب دقون",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0001096080377465114
+    },
+    {
+      "text": "بعد تدمير الانقلاب لقرية دلجا فى المنيا دمروا وأحرقوا وسرقوا قرية العتامنة فى سوهاج انتظروا غضب الصعيد",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 2.190614031860605e-05
+    },
+    {
+      "text": "brasmi rjel",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.002856501378118992
+    },
+    {
+      "text": "pourquoi tmasse5 fiha koune rajel pourquoi ta7ki 3liha koune rajel normalement 5rajt m3aha c",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.021655675023794174
+    },
+    {
+      "text": "5 هاتلي اخوان أي حاجة مش تنوين ومش ضمير اخوان وبعدها كلمة مش هتلاقي غير لوط وشياطين!",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0007473660516552627
+    },
+    {
+      "text": "جريمة الأهرام",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 4.308441566536203e-05
+    },
+    {
+      "text": "الجبناء يكذبون علنا احدهم يقول ان العسكر لم يحكموا مصر اخر 60 عاما ويطالب بخضوع مصر للجيش واستشارته فى اى حاجة تخصه",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 8.921940752770752e-05
+    },
+    {
+      "text": "و انت طيب يا شاعر يا رائع",
+      "source": "astd",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.6370285749435425
+    },
+    {
+      "text": "yosr barkia nchkoun mil prepa",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.002982668811455369
+    },
+    {
+      "text": "winhi il kayme mte3koun echbikoum metkabinne?????",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.9992231130599976
+    },
+    {
+      "text": "5sara chwaya vues 3leh",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.09989171475172043
+    },
+    {
+      "text": "#ميلان يعيش مهزلة ادارية ليس لها مثيل بتاريخه ميلان الى المجهـول ميلان الى الهاوية ميلان الى الدمار #ميلانستا",
+      "source": "astd",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.9948981404304504
+    },
+    {
+      "text": "mala tahana",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.026112573221325874
+    },
+    {
+      "text": "شكراً :)",
+      "source": "astd",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9998904466629028
+    },
+    {
+      "text": "lal5ir fik oulafi elliyasma3fik oubarra ghatti bazoultek we5chem",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0013938149204477668
+    },
+    {
+      "text": "تجار الدين يكذبون ويعتدون ويتواطئون ويزورون الاستفتاء ثم يقيمون الصلاة انفصال كامل بين العقيدة والسلوك يستدعي التأمل ويحتاج الى علاج نفسي",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.026280691847205162
+    },
+    {
+      "text": "هل من الممنوع ان يوجه احد انتقادا لقرارت المجلس العسكري الا يكفى العسكري كل هذا النفاق الرخيص في الاعلام الحكومي الثورة تحتاج جولة اخرى",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.002600673120468855
+    },
+    {
+      "text": "mesrati achref wallah kont da5el bech n9ollo 3lih nal9ak sba9tni kifech yetnsa el kartha weld nahdi",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.0015064742183312774
+    },
+    {
+      "text": "احنا كدة مش بنتشطر غير علي بعضينا #المصريين",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.00037678205990232527
+    },
+    {
+      "text": "tfouh 3la zok omek w zok om el bhayem eli 5alaw wa7ed kifek yousel ymathel tounes",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 4.0176902984967455e-05
+    },
+    {
+      "text": "selin aydas mais non il a des problÃ¨mes psychologiques le mec",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.012607360258698463
+    },
+    {
+      "text": "ma7leeeha leghneya bravo",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9999891519546509
+    },
+    {
+      "text": "tooop aale5er bravo",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9999889135360718
+    },
+    {
+      "text": "ena manjewibch el 7awyin",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.05668575316667557
+    },
+    {
+      "text": "Samer Yahyaoui Adem Chouaibia haw lm3alem hhhhhhhhhhh",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.7400561571121216
+    },
+    {
+      "text": "انا بحترم وبحب فريق #كاريوكى فهما على الاقل اتكلموا بطريقتهم الى هى الفن فى وقت سكت فيه مشايخ ودقون ناس بترقص وناس بتموت",
+      "source": "astd",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.002347803208976984
+    },
+    {
+      "text": "صدق من قال لاتستطيع شراء الاخوان لانهم قوم لاسعر لهم لايبيعون آخرتهم بدنياهم لايرضون بغيررضى الله بديلا لله درهم وطوبى لهم #انصاف_الاخوان",
+      "source": "astd",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.0019512862199917436
+    },
+    {
+      "text": "دولة #القانون #القضاء_الشامخ أوبهة سجن 42 متهما ما بين3 إلى23 عاما بتهمة\"التظاهر وقطع الطريق\"بالمنيا #مصر #الثورة",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 1.1389874998712912e-05
+    },
+    {
+      "text": "meskina malla mytho",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 1.0334356375096831e-05
+    },
+    {
+      "text": "rabi yhanik",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 4.298181738704443e-05
+    },
+    {
+      "text": "ya maryam brabii o5rij mil midya rak mas5a bercha w nahchmou bik",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 1.1286310837022029e-05
+    },
+    {
+      "text": "w howa wach dakhlo w yzid yafda7 fiha",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.9966024160385132
+    },
+    {
+      "text": "1540 _ عقاب المخرب هو القتل عند الحقراء عديمي الإنسانية فقط كفاية هذا المنطق الدنيء بتاع الحيوانات عقاب المخرب ليس جريمة قتل",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 2.029666575253941e-05
+    },
+    {
+      "text": "يا رب… إن عبدك جلال عامر جعلنا جميعاً نبتسم في الدنيا وأدخل السرور إلى قلوبنا، اللهم أجعله مبتسماً عندك، مسروراً في جنتك",
+      "source": "astd",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9988985061645508
+    },
+    {
+      "text": "meli bdat lghonia w hia natsadar natsadar ma tsadrat ma walo",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.2660979926586151
+    },
+    {
+      "text": "من الطبيعي ان تجد شخصا منافقا ومن الممكن ان تجد رجل دين منافقا لكن ما يفعله على جمعه تخطى كل الحدود",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.012533408589661121
+    },
+    {
+      "text": "كلية استغفر الله العظيم المعيدين عايزين يعملوا فيها دكاترة وبيشتغلوا علي مزاجهم #فنون_تطبيقية #دمياط",
+      "source": "astd",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.9298942685127258
+    },
+    {
+      "text": "سعدت بلقاء أهالى المنصورة و فخور بأعضاء حملتي بالدقهلية الذين اتاحوا لي هذا اللقاء ورتبوا زيارة الكنيسة ولقاء القوى السياسية",
+      "source": "astd",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.6416091322898865
+    },
+    {
+      "text": "3leh bjeh rabi yeziew ml 9oheb",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.002976376563310623
+    },
+    {
+      "text": "yeki fama halka hdech",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.5925982594490051
+    },
+    {
+      "text": "lclip msawar f tunes les paysages yeesr ma7lehom",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9352678060531616
+    },
+    {
+      "text": "mchi bsiff thderlkom 3srar dar t3yoo",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0003666674892883748
+    },
+    {
+      "text": "3 غير صحيح! التوقيع لخالد كان لتمكينه وهو الشاب الوحيد والأكثر جراءة في الدفاع عن المدنية من دخول السباق الرئاسي",
+      "source": "astd",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9980924725532532
+    },
+    {
+      "text": "raw3aaa 5edma tayaraaa bravoo",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9999878406524658
+    },
+    {
+      "text": "مرسى لم يعد رئيسًا لخروجه على الشرعية وقراراته غير ثورية",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0001491072471253574
+    },
+    {
+      "text": "ai ahna nohkomou",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9998307228088379
+    },
+    {
+      "text": "لا تقحمونا في سياستكم القذرة #الكورة_للجماهير",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0007043126970529556
+    },
+    {
+      "text": "Rabi m3ek",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9999923706054688
+    },
+    {
+      "text": "5edma mezyana barcha bravooo wlh",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9999854564666748
+    },
+    {
+      "text": "nik omou langliz b9aw mbahmin ya zebi kifÃ©h cha3b mtha9ef w3mal revo yji mnayÃ©k kima hÃ©dha ya7ki fi forum davos dirab ghanouchi wejbÃ©li wenahdha mta3 zÃ©bi mala johÃ©l kelmtin 3ala 3adh'hom maynajmch yont9hom s7a7",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 9.94361653283704e-06
+    },
+    {
+      "text": "khritou fih ya3ni ki 3maltou haka",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 2.507288627384696e-05
+    },
+    {
+      "text": "هل ادرك الحقراء الحقيقة؟ اوباما واعوانه خالفوا الدستور الاميركى وتم صرف المساعدات العسكرية لمصر رغم الانقلاب",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 1.847241037467029e-05
+    },
+    {
+      "text": "#جنايات_المنيا : تصدر حكماً بإعدام 37 إرهابيا اخوانياً وبحبك 492 لمده 25 عاما في قضيه اعمال العنف بمطاي بعد عزل الرئيس الخائن #محمد_مرسي",
+      "source": "astd",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.0018074044492095709
+    },
+    {
+      "text": "bravo ousteth hssan",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9999637603759766
+    },
+    {
+      "text": "nheb naaref aleh fahmi riahi maandouch chaine youtube se3a fanen behy style mte3ou diffÃ©rent o zid yaamel fel plus",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 8.132228686008602e-06
+    },
+    {
+      "text": "fakir mt3 sbo3i sl3a hhhh hhhhh hhhhh hhhh hhhhhhhhhhhhhhhhhhhhhhhhhhhhhh",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.05054951459169388
+    },
+    {
+      "text": "ابتسم في وجه الناس فإنها صدقة",
+      "source": "astd",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.04876673221588135
+    },
+    {
+      "text": "اكثر شعور يوجع ! ^#لما تجوع في بيت مو بيتكم ☺**",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.024555334821343422
+    },
+    {
+      "text": "الحمد لله تملأ الميزان",
+      "source": "astd",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9999439716339111
+    },
+    {
+      "text": "ana toujour netfarege fih",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.00022673099010717124
+    },
+    {
+      "text": "bab bab bab",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.0030912638176232576
+    },
+    {
+      "text": "الامن والامان في حكم العسكر اصبحنا فعلا اضحوكمة العالم #انتخبوا_البرص",
+      "source": "astd",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.8888803124427795
+    },
+    {
+      "text": "hahahahahaha saha lik wbarra ahki kima theb 4ib ya gat al3eb ya far",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 1.599745337443892e-05
+    },
+    {
+      "text": "مرسي: أحيي السويس الباسلة وبور سعيد الصامدة وهاقول لهم هانيمكو من المغرب",
+      "source": "astd",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.9986693859100342
+    },
+    {
+      "text": "اعتراف من نقابة الصحفيين الفاسدة: هناك مناخ معادى لحرية الصحافة بعد الانقلاب أكثر من إى وقت سابق، الصحافة اتهانت",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0003750086179934442
+    },
+    {
+      "text": "m3alma",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9999841451644897
+    },
+    {
+      "text": "عايزه اعمل مجتمع ربعاوى بعيد عن الفلول و اللى عايزهم #فلول # شعب بلا اخلاق #ستحاسبووون",
+      "source": "astd",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.6033127903938293
+    },
+    {
+      "text": "المادة 139: 16 معترض وبعد نقاش 8 دقائق يعاد التصويت على النص يعترض 4 فقط لمنع تأجيل 48 ساعة بحسب اللائحة! #سلق_الدستور",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0015756157226860523
+    },
+    {
+      "text": "clip yesr tayara",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9999948740005493
+    },
+    {
+      "text": "يهنئ حزب الوسط الدكتور عبد الفتاح ماضي بتعيينه رئيسا للمجلس القومى للشباب ويتمنى له التوفيق\"",
+      "source": "astd",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.12787704169750214
+    },
+    {
+      "text": "bjadek tahkii clayton wa9tha f taraji badra j3aydi l mneri fama ken hagui wa9tha kawer f etoile w imed mhadhbi f css santos f france w jaziri w boazizi f turkia kife jebtha 90 pour 100 belehyy",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.12201396375894547
+    },
+    {
+      "text": "barra nayek",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.9999595880508423
+    },
+    {
+      "text": "#الواتساب_معلق",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.15904617309570312
+    },
+    {
+      "text": "w ana vraiment variment mafhemtech kifech mafahmekch melawel vraiment variment 3edaha alik w enti professionnel hhh",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.49709174036979675
+    },
+    {
+      "text": "belahi 9ololi ta hadhika mis ti t9olch 3leha jarana ma8no9a",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0011381313670426607
+    },
+    {
+      "text": "kent tounes kent dawla kent rojla kent me7aba kent kora kent forga kent gar7a nye hasra o raby yesaberna ala 3esafer eli 3andena tawa",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0012385195586830378
+    },
+    {
+      "text": "2د بل وأغراهم بالفعلة الإجرامية المتمثلة في تهديد المجتمع بالعنف، وبالتحريض على ممارسته باسم شرعية سقطت، وبالشحن الطائفي والمذهبي",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 3.6368637665873393e-05
+    },
+    {
+      "text": "karim khirrr min baalouch desolé",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9999711513519287
+    },
+    {
+      "text": "في مصر 8500 قتيل على الطرق في 2010 ولا حد بيعمل حاجة",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.00018226943211629987
+    },
+    {
+      "text": "اتابع بسعادة واعجاب مئات المغردين الشجعان اسلوب شيق وخفة دم ورؤية ناضجة واستنتاجات مذهلة مواهب مصر كثيرة يدفنها الفساد والواسطة واللصوصية",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.013679862022399902
+    },
+    {
+      "text": "ya m3alem ka2rym erfess 3a deniya wi fihom w 3iiiich rabi izidek",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.03551967069506645
+    },
+    {
+      "text": "mÃ©chancetÃ© gratuite elle ressemble Ã  une ventouse et se crois belle idiote",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 2.4657423637108877e-05
+    },
+    {
+      "text": "الوعود المتكررة بانتخابات حرة نزيهة فى غياب الضمانات البديهية لنزاهتها هى مجرد كلام اجوف كفانا خداعا للشعب",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0017089368775486946
+    },
+    {
+      "text": "tfih 3al 97aab",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 5.836583113705274e-06
+    },
+    {
+      "text": "pro hika allahou a3lim hiya chnawa mata7komech 3leha ana just 7abit n9oul anou rahou le3re maybayanech 79i9et akil cha5s haka ctt w rabi yihdeha w yihdina nas lkol",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.8306294083595276
+    },
+    {
+      "text": "bravo abdelhmdid bounek",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9999825954437256
+    },
+    {
+      "text": "miss mima ranim inchallah la3kouba leek",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9864231944084167
+    },
+    {
+      "text": "إخلاء سبيل #سما_المصرى وتغريمها 20 ألف جنيه فى قضية بث قناة \"#فلول\"",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.007448464632034302
+    },
+    {
+      "text": "yekhy shbykom 3lyh raajel tawa l7ekya wfet w ntouma tar3jou tka3rrou fi lawthou3 khater l9ytouh mahoush 9aary barsha te7bou t3agboha 3lyh 7raam 3likom",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0001767400826793164
+    },
+    {
+      "text": "nvraiment bravo",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.999993085861206
+    },
+    {
+      "text": "honnetement dhahra 3a9la w khatiha sakhfetni dhaher 3anet m nes",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.8039320707321167
+    },
+    {
+      "text": "5ayfa mel mot mahou bari estri ro7k w sali gati cha3rek wenti bzezlek beyna may5af men el mot ken lem9aser fi 7a9 rabi nbas ya3mlou fih eboso 3ala zboubna 3ala 5ater el buzz ya3tou sramhom",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 6.870146171422675e-05
+    },
+    {
+      "text": "hhhhhh razi hab idiz gaza kalhom el hakam emta3 league de champion yekhi ahmed lemghirbi kalou ech khala drogba cha3ra la ekléh",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.005430691875517368
+    },
+    {
+      "text": "kitab maftou7 y a mama y a mama",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0010576164349913597
+    },
+    {
+      "text": "1 تم الاستماع إلى أقوالي اليوم في البلاغ المقدم من أحد المحامين، وليس من قضاة، ضدي في ١٧ يونيو ٢٠١٣ بزعم أن إحدى التغريدات بها إهانة للقضاء",
+      "source": "astd",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.650390088558197
+    },
+    {
+      "text": "Bonne continuation inchallah",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9999839067459106
+    },
+    {
+      "text": "لما يبقى اللي بينقلوا الأخبار للناس بالعقلية دي إزاي ممكن تثق في شبكة رصد دي وتسلمها عقلك قدرة مدهشة على خداع النفس",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 9.83172285486944e-05
+    },
+    {
+      "text": "allah yar7mk y sofyan cha3ri",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9953950047492981
+    },
+    {
+      "text": "يالله فورا أول ما أستعيد السيطرة على الدي إم نتفق بالكتير على يوم الأربعإنت واحشني جدا",
+      "source": "astd",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.18015941977500916
+    },
+    {
+      "text": "ali mohamed ali omek ela 9a7baaaaaa 7ar9ek ch3ir 3asbaaaaaaaaa",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 2.3034588593873195e-05
+    },
+    {
+      "text": "hal mridh ma3ach tjibouh",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 4.22463272116147e-05
+    },
+    {
+      "text": "2) اعترف بالمطالب المشروعة المتعلقة بحكومة إنقاذ وطني وتعديل الدستور وتقنين وضع جماعة الإخوان كإطار للحوار، 3) أقر بإلزامية نتائج الحوار",
+      "source": "astd",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 4.123909093323164e-05
+    },
+    {
+      "text": "حق شهدائنا يضيع بشكل منظم نظامنا القضائي عاجز عن القصاص والجهات التشريعية والتنفيذية لم تدعمه، ومحاسبة كل من قصر في جمع الأدلة ضرورة",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0004904785309918225
+    },
+    {
+      "text": "uiii hnina w tayba mai 9owetha matbayanch",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.005126865580677986
+    },
+    {
+      "text": "samara fans likeeeee shmeta f nabara",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.8049494028091431
+    },
+    {
+      "text": "ريتويت يافنان",
+      "source": "astd",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.9999958276748657
+    },
+    {
+      "text": "taaml aleha kif wlh",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.0034032186958938837
+    },
+    {
+      "text": "اعلم أنه كلما نُزع منك في الأرض شيئا جميلاً سيخبئ لك شئ في السماء أجمل",
+      "source": "astd",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9504112601280212
+    },
+    {
+      "text": "#الشروق | إصابة 10 جنود نتيجة إطلاق مجهولين النار على سيارتي أمن مركزي بالشرقية #",
+      "source": "astd",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.9982413053512573
+    },
+    {
+      "text": "' sa3di tayara fi lmsata hhh",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.9999291896820068
+    },
+    {
+      "text": "awel 7aja ena manjawebech 7awi",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.9734134078025818
+    },
+    {
+      "text": "ضبط حشيش مع #لاجئين سوريين بالمفرق #شاهد التفاصيل من هنا:",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.01761740818619728
+    },
+    {
+      "text": "#جمعية_الاقل_من1000_فولورز أدركوا اللحظه لن تنعموا بالفولورز مرة اخرى المجد للكادحين لقد ولى زمن النخب",
+      "source": "astd",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.9441511034965515
+    },
+    {
+      "text": "amin ya rabi",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9997697472572327
+    },
+    {
+      "text": "bara nik omok ye kleb ye tahan taw boun yetnek ye klb ye tahan",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 5.487510406965157e-06
+    },
+    {
+      "text": "ahki bil3arbi manstik",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0013389704981818795
+    },
+    {
+      "text": "\" للأسف في مصر عندنا جميع أنواع السياحة ومش عارفين نستغلها\"! #كلام_و_كلام #السادة_المحترمون …",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.06935856491327286
+    },
+    {
+      "text": "Chnou barnamejkom wchnia kafaatkom wmoahlatkom??",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9746959805488586
+    },
+    {
+      "text": "lm5lou9a hadi mrida blkdb hhhh",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 1.2990132745471783e-05
+    },
+    {
+      "text": "انتظرت فى التعليق على مقال فهمى هويدى حتى قراءة الجزء الثانى الذى نشر اليوم وللاسف: ما طلبه هويدى لا يجرؤ اى انقلابي على طلبه",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.2936474680900574
+    },
+    {
+      "text": "hahaha w eni zedaa",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9999308586120605
+    },
+    {
+      "text": "أون تى في تعيش سكرات الموت وهى تتحرك خلف الشرطة والجيش لتصور علي الهواء تمثيليات القبض علي الإرهاب",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 1.744217297527939e-05
+    },
+    {
+      "text": "sandra bruel kol oehed o kifeh yheb yahki shyh tounseya mais elle veut s exprimer en francais ty lwehed saat mayarech ywasel haja bloughtou khali ya heya li aaycha ghady o andha nationalité française",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.19534501433372498
+    },
+    {
+      "text": "mahleha l ghneya w l clip 3",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9999958276748657
+    },
+    {
+      "text": "Hani m3Akom MA tensewnich",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.015515252016484737
+    },
+    {
+      "text": "3ych sa7bi",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 2.7642141503747553e-05
+    },
+    {
+      "text": "مصر التي تسجن ابو إسماعيل وتعلي شأن الهام شاهين {طارئة}",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.00034883597982116044
+    },
+    {
+      "text": "صناعة الكذب ! #الجزيرة",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.004036464728415012
+    },
+    {
+      "text": "و انت مالك",
+      "source": "astd",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.9994643330574036
+    },
+    {
+      "text": "123 هنا خطأ مننا نحن الأحزاب المدنية فلقد وافقنا على هذا لعدم خبرتنا",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0009856071555987
+    },
+    {
+      "text": "hhhh oui très charmant yfata9",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9996401071548462
+    },
+    {
+      "text": "le trebhek",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 6.648579528700793e-06
+    },
+    {
+      "text": "امير عيد هو اللي فعلا يتقال عليه ستريكر صريح #كاريوكي #السكة_شمال",
+      "source": "astd",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9997426867485046
+    },
+    {
+      "text": "Hhh men antoom",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.4218282997608185
+    },
+    {
+      "text": "W Za3ma entom Eli bch tsal7ouha benzart??",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.01773703843355179
+    },
+    {
+      "text": "3aycha fi ka3ba gÃ¢teau hhhhh",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.000305379246128723
+    },
+    {
+      "text": "نسأل الله أن يحفظ شيخنا من كل مكروه ويمن عليه الصحة والعافية #سلامتك_يا_خليفة \"",
+      "source": "astd",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9149197340011597
+    },
+    {
+      "text": "كتب احد السوريين الجيش امتص دمنا اربعين عاما ثم قتلنا نحن فى مصر عانينا نفس المأساة ولكن لستين عاما",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 6.62444144836627e-05
+    },
+    {
+      "text": "tfatta9 bravo",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9999963045120239
+    },
+    {
+      "text": "الاخوان ينزلون علم مصر من على وزارة الزراعة لا وطنية وطنية يعني",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 2.1097728676977567e-05
+    },
+    {
+      "text": "Rabbi m3ana se77etna dha3ette menna bekri esse3founa wenadhfou elmou7it lawledna rajaeen",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.7446193695068359
+    },
+    {
+      "text": "bravo bravo bravo bravo",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9999966621398926
+    },
+    {
+      "text": "في أول لقاء تليفزيوني له، حسن هيكل يتنصل من جمال مبارك ويدافع عن هيرميس ويشرح رؤيته لاقتصاد مصر آخر كلام ١١م",
+      "source": "astd",
+      "gold": 0,
+      "pred": 1,
+      "prob_pos": 0.9998471736907959
+    },
+    {
+      "text": "48670715 _ قلت وأكرر المجد لعاصري الليمون لأن وجودهم على رأس معارضي مرسي الآن هو ماينفي عنها تهم الفلولية",
+      "source": "astd",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.01764679327607155
+    },
+    {
+      "text": "chnouwa hatha chihemkom feha",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.0018840412376448512
+    },
+    {
+      "text": "من لا يعرف قدر المستشار مكي وقضاة الاستقلال الأجلاء عليه ان يعود الى معركتهم العظيمة في عام 2005 ضد نظام مبارك ليعرف دورهم التاريخي للوطن",
+      "source": "astd",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.6297815442085266
+    },
+    {
+      "text": "wiouu",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9999905824661255
+    },
+    {
+      "text": "عن فرحتك وانت بتجدد الباقه",
+      "source": "astd",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.0010611213510856032
+    },
+    {
+      "text": "masekh hal rajel ma nehemlouch wejeh l dhabout",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.04481353983283043
+    },
+    {
+      "text": "الإخوان بغبائهم سيدمرون انفسهم ذاتيا لا تعطيهم قبلة الحياة باتخاذهم مثلا أعلى لممارسة الفاشية و العنصرية لا تفسد انتصارك بتبني أساليبهم",
+      "source": "astd",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 0.00031088010291568935
+    },
+    {
+      "text": "#تويتة فى عشق الكيان #الاهلى",
+      "source": "astd",
+      "gold": 1,
+      "pred": 0,
+      "prob_pos": 0.4157702326774597
+    },
+    {
+      "text": "yiiiÃ¬iiiii maryem miskina kedbet kedba wsad9etha galo miss fi 2 anten wa9res min ba3dakom",
+      "source": "tunizi",
+      "gold": 0,
+      "pred": 0,
+      "prob_pos": 7.954805914778262e-05
+    },
+    {
+      "text": "bendir man jameayaa zeyd",
+      "source": "tunizi",
+      "gold": 1,
+      "pred": 1,
+      "prob_pos": 0.9999854564666748
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "lid": {
+    "n_tokens": 29810,
+    "empty_tokens": 1,
+    "invalid_tags": 0,
+    "missing_values": 0,
+    "n_sentences": 2642,
+    "duplicate_sentences": 5,
+    "sentences_after_dedup": 2638,
+    "train_sentences": 2113,
+    "train_tokens": 23474,
+    "val_sentences": 261,
+    "val_tokens": 2889,
+    "test_sentences": 264,
+    "test_tokens": 3424
+  },
+  "sentiment": {
+    "tunizi_malformed_prefix_lines": 2,
+    "rows_before_dedup": 5483,
+    "empty_texts": 0,
+    "duplicate_texts": 51,
+    "duplicates_with_conflicting_labels": 5,
+    "rows_after_cleaning": 5427,
+    "train_size": 4341,
+    "val_size": 543,
+    "test_size": 543
+  },
+  "translit": {
+    "train_pairs": 48409,
+    "val_pairs": 2600,
+    "test_pairs": 2767
+  }
+}

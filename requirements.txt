@@ -1,0 +1,16 @@
+# Tested with Python 3.13 (CPU) — also works on Google Colab (Python 3.10+, GPU)
+torch>=2.2
+transformers>=4.44
+sentencepiece>=0.2
+protobuf>=4.25
+scikit-learn>=1.4
+sklearn-crfsuite>=0.5
+pandas>=2.1
+numpy>=1.26
+matplotlib>=3.8
+seaborn>=0.13
+arabic-reshaper>=3.0
+python-bidi>=0.4
+jupyter
+nbformat>=5.9
+gradio>=4.0          # demo app (bonus)

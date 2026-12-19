@@ -1,0 +1,20 @@
+{
+  "pct_sent_with_switch": 0.2414708112206217,
+  "mean_cmi_mixed": 26.758834818412105,
+  "pct_arabizi_with_digit": 0.223205101830899,
+  "tag_counts": {
+    "arabizi": 4861,
+    "english": 16549,
+    "french": 149,
+    "arabic": 2671,
+    "shared": 1398,
+    "other": 4159
+  },
+  "mean_sent_len": 11.291508718726307,
+  "sent_by_source_label": {
+    "astd_0": 1684,
+    "astd_1": 799,
+    "tunizi_0": 1484,
+    "tunizi_1": 1460
+  }
+}
