@@ -33,7 +33,7 @@ Required ablations (with/without normalisation, with/without character features)
 | Sentiment (Arabizi, Tunisian) | TUNIZI (Fourati et al., 2020) — 3,000 YouTube comments | as published by iCompass |
 | Sentiment (Arabic script, Egyptian) | ASTD (Nabil et al., 2015) — POS/NEG tweets only | GPL-2.0 (`data/raw/ASTD_LICENSE`) |
 | Transliteration pairs | DODa — Darija Open Dataset (Latin↔Arabic) | CC BY-NC 4.0 (`data/raw/DODA_LICENSE`) |
-| Self-annotated sample | 150 unlabelled Reddit sentences from the same corpus' raw part, + guidelines (human labels not yet collected; Model 3 vs corpus auto-tags: 91.6 % agreement, κ 0.84, `scripts/sample_model_vs_autotag.py`) | `annotation/` |
+| Self-annotated sample | 150 Reddit sentences from the same corpus' raw part, + guidelines; the first 75 (979 tokens) labelled independently by two team members: token κ 0.78 (0.84 on words), sentiment κ 0.48. Both annotators saw Model 3's suggestions, so agreement is an upper bound | `annotation/` |
 
 All raw files are in `data/raw/`; `python -m src.data` rebuilds the cleaned splits in `data/processed/` (LID split **by post**, 80/10/10, seed 42; sentiment stratified by source × label).
 
@@ -103,6 +103,19 @@ Full tables: `results/headline_comparison.csv`, `results/ablations.csv`, `result
 | Model 3 (XLM-R multitask) | 95.9 | 91.2 | 90.2 | 89.4 | 92.2 |
 
 XLM-R degrades least on Arabizi switches, but tags only 43–46 % of lone Arabic-script words correctly (mostly as English), where Model 1 and the CRF are near 100 %: only 1.9 % of Arabic-script training words appear inside a sentence in another language. Details: report section 9.3, `results/robustness.json`, `results/figures/robustness_switch_rate.png`.
+
+## Self-annotated sample and dataset release
+`annotation/` holds the 150-sentence sample, the guidelines, both annotators' labels for the first 75 sentences (`self_annotation_sample_tokens_prefilled.csv`: `annotator_A`, `annotator_B`; `self_annotation_sample_sentences.csv`: `sentiment_A`, `sentiment_B`) and the labelling workbooks. `python annotation/agreement.py` prints agreement; `python -m scripts.eval_self_annotated` scores every model on the 859 tokens both annotators agree on (`results/self_annotation_results.json`):
+
+| System | Accuracy | Macro-F1 |
+|---|---|---|
+| Corpus automatic tagger | 0.942 | 0.843 |
+| CRF baseline | 0.922 | 0.842 |
+| Model 1 (scratch) | 0.907 | 0.822 |
+| Model 2 (XLM-R) | 0.960 | 0.895 |
+| Model 3 (XLM-R multitask) | 0.970 | 0.919 |
+
+Model 3 is favoured on this sample because both annotators saw its suggestions (report sections 2, 6 and 9.4).
 
 ## Use of AI assistance
 Parts of the code, documentation and analysis were drafted with an AI assistant (Claude, Anthropic) and then reviewed, run and checked by the team, as required by the course's academic-integrity rules. Every team member must be able to explain every component — see the per-component explanations in notebooks 02–04.

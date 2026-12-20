@@ -1,0 +1,165 @@
+{
+  "sentences": 75,
+  "tokens": 979,
+  "lid": {
+    "raw_agreement": 0.8774,
+    "kappa": 0.7797,
+    "kappa_words_only": 0.8421,
+    "n_words_only": 840,
+    "per_tag_agreement_A": {
+      "arabizi": 0.895,
+      "english": 0.9692,
+      "french": 0.0,
+      "arabic": 1.0,
+      "shared": 0.2424,
+      "other": 0.925
+    },
+    "confusion_A_rows_B_cols": {
+      "arabic": {
+        "arabic": 2,
+        "arabizi": 0,
+        "english": 0,
+        "other": 0,
+        "shared": 0
+      },
+      "arabizi": {
+        "arabic": 0,
+        "arabizi": 162,
+        "english": 3,
+        "other": 4,
+        "shared": 12
+      },
+      "english": {
+        "arabic": 0,
+        "arabizi": 9,
+        "english": 597,
+        "other": 3,
+        "shared": 7
+      },
+      "french": {
+        "arabic": 0,
+        "arabizi": 1,
+        "english": 0,
+        "other": 0,
+        "shared": 0
+      },
+      "other": {
+        "arabic": 0,
+        "arabizi": 2,
+        "english": 3,
+        "other": 74,
+        "shared": 1
+      },
+      "shared": {
+        "arabic": 0,
+        "arabizi": 5,
+        "english": 9,
+        "other": 61,
+        "shared": 24
+      }
+    },
+    "A_tagged_punct_or_number_as_shared": 61,
+    "agreement_with_model3_hint": {
+      "A": 0.8662,
+      "B": 0.9571
+    },
+    "kappa_with_corpus_auto_tags": {
+      "A": 0.7198,
+      "B": 0.8551
+    }
+  },
+  "sentiment": {
+    "raw_agreement": 0.7333,
+    "kappa": 0.4845,
+    "distribution_A": {
+      "neutral": 45,
+      "negative": 18,
+      "positive": 12
+    },
+    "distribution_B": {
+      "neutral": 53,
+      "negative": 11,
+      "positive": 11
+    }
+  },
+  "gold_tokens": 859,
+  "gold_tag_counts": {
+    "english": 597,
+    "arabizi": 162,
+    "other": 74,
+    "shared": 24,
+    "arabic": 2
+  },
+  "sentiment_gold_items": 15,
+  "lid_models_on_agreed_tokens": {
+    "Corpus automatic tagger": {
+      "accuracy": 0.9418,
+      "macro_f1": 0.8432,
+      "per_tag_f1": {
+        "arabic": 1.0,
+        "arabizi": 0.8997,
+        "english": 0.9699,
+        "other": 0.9655,
+        "shared": 0.381
+      }
+    },
+    "CRF baseline": {
+      "accuracy": 0.922,
+      "macro_f1": 0.8423,
+      "per_tag_f1": {
+        "arabic": 1.0,
+        "arabizi": 0.8487,
+        "english": 0.957,
+        "other": 0.953,
+        "shared": 0.4528
+      }
+    },
+    "Model 1 (scratch)": {
+      "accuracy": 0.9069,
+      "macro_f1": 0.8216,
+      "per_tag_f1": {
+        "arabic": 1.0,
+        "arabizi": 0.8355,
+        "english": 0.9521,
+        "other": 0.9595,
+        "shared": 0.3611
+      }
+    },
+    "Model 2 (XLM-R)": {
+      "accuracy": 0.9604,
+      "macro_f1": 0.8945,
+      "per_tag_f1": {
+        "arabic": 1.0,
+        "arabizi": 0.9231,
+        "english": 0.9882,
+        "other": 0.961,
+        "shared": 0.6
+      }
+    },
+    "Model 3 (XLM-R multitask)": {
+      "accuracy": 0.9697,
+      "macro_f1": 0.9194,
+      "per_tag_f1": {
+        "arabic": 1.0,
+        "arabizi": 0.9521,
+        "english": 0.989,
+        "other": 0.9673,
+        "shared": 0.6885
+      }
+    }
+  },
+  "sentiment_models_on_agreed_polar_sentences": {
+    "Model 1 (scratch)": {
+      "accuracy": 0.6,
+      "macro_f1": 0.5982
+    },
+    "Model 2 (XLM-R)": {
+      "accuracy": 0.8667,
+      "macro_f1": 0.8611
+    },
+    "Model 3 (XLM-R multitask)": {
+      "accuracy": 0.8,
+      "macro_f1": 0.7964
+    }
+  }
+}
