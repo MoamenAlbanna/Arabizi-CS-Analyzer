@@ -4,7 +4,6 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MoamenAlbanna/Arabizi-CS-Analyzer/blob/main/notebooks/00_run_on_colab.ipynb) — run the demo in the browser, nothing to install.
 
-📄 Bonus paper (ACL format): [`paper/paper.pdf`](paper/paper.pdf) · Report: [`docs/Project_Report.pdf`](docs/Project_Report.pdf)
 
 Takes social-media text that mixes **Arabizi (Franco)**, **Arabic script**, **English** and **French** and returns:
 
