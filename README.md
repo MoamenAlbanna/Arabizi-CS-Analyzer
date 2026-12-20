@@ -33,7 +33,7 @@ Required ablations (with/without normalisation, with/without character features)
 | Sentiment (Arabizi, Tunisian) | TUNIZI (Fourati et al., 2020) — 3,000 YouTube comments | as published by iCompass |
 | Sentiment (Arabic script, Egyptian) | ASTD (Nabil et al., 2015) — POS/NEG tweets only | GPL-2.0 (`data/raw/ASTD_LICENSE`) |
 | Transliteration pairs | DODa — Darija Open Dataset (Latin↔Arabic) | CC BY-NC 4.0 (`data/raw/DODA_LICENSE`) |
-| Self-annotated sample | 150 Reddit sentences from the same corpus' raw part, + guidelines; the first 75 (979 tokens) labelled independently by two team members: token κ 0.78 (0.84 on words), sentiment κ 0.48. Both annotators saw Model 3's suggestions, so agreement is an upper bound | `annotation/` |
+| Self-annotated sample | 150 Reddit sentences from the same corpus' raw part, + guidelines; the first 75 (979 tokens) labelled independently by Belal Salah (A) and Mahmoud Magdy (B): token κ 0.78 (0.84 on words), sentiment κ 0.48. Both annotators saw Model 3's suggestions, so agreement is an upper bound | `annotation/` |
 
 All raw files are in `data/raw/`; `python -m src.data` rebuilds the cleaned splits in `data/processed/` (LID split **by post**, 80/10/10, seed 42; sentiment stratified by source × label).
 
@@ -93,7 +93,7 @@ Transliterator (2,694 unseen words): exact match 0.438 / CER 0.185 vs. rule base
 Full tables: `results/headline_comparison.csv`, `results/ablations.csv`, `results/hparam_sweep_m1_lid.json`, notebook 05.
 
 ## Research bonus: robustness to synthetic code-switching
-117 English-only test sentences are turned into code-switched text by swapping English words for Levantine/Egyptian Arabic from a 148-word lexicon checked by a native-speaker team member, in Arabizi or Arabic script, at rates up to 39 % of all tokens (3 seeds per rate). Overall LID token accuracy:
+117 English-only test sentences are turned into code-switched text by swapping English words for Levantine/Egyptian Arabic from a 148-word lexicon checked by a native-speaker team member (Omar Ahmed), in Arabizi or Arabic script, at rates up to 39 % of all tokens (3 seeds per rate). Overall LID token accuracy:
 
 | Model | No switches | Arabizi, 16 % | Arabizi, 39 % | Arabic script, 16 % | Arabic script, 39 % |
 |---|---|---|---|---|---|
@@ -128,3 +128,5 @@ Parts of the code, documentation and analysis were drafted with an AI assistant 
 | 3 · Belal Salah (2305335) | Model 1: Transformer from scratch | Character-feature ablation, hyper-parameter search | `src/scratch_transformer.py`, `src/models_scratch.py`, `src/vocab.py`, notebook 02, `scripts/hparam_sweep.py` |
 | 4 · Mahmoud Magdy (2305332) | Model 2: XLM-R fine-tuning | Evaluation and error analysis | `src/exp_hf.py`, `src/train_utils.py`, `src/analysis.py`, `src/cs_stats.py`, notebook 03 |
 | 5 · Ziad Nasser (2305438) | Model 3: multitask | Comparison, system integration and demo | notebooks 04–05, `src/pipeline.py`, `app/app.py`, `app/rag.py` |
+
+**Shared work.** Self-annotated sample: Belal Salah (annotator A) and Mahmoud Magdy (annotator B) labelled it independently. Robustness study: designed and discussed by the whole team; Omar Ahmed checked the swap lexicon.
