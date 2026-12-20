@@ -37,7 +37,7 @@ def main():
                    "n_words_only": int(alpha.sum()),
                    "per_tag_agreement_A": {t: r((B[A == t] == t).mean()) for t in D.LID_TAGS if (A == t).any()},
                    "confusion_A_rows_B_cols": pd.crosstab(A, B).to_dict(orient="index"),
-                   "A_tagged_punct_or_number_as_shared": int(((A == "shared") & ~alpha).sum()),
+                   "B_tagged_punct_or_number_as_shared": int(((B == "shared") & ~alpha).sum()),
                    "agreement_with_model3_hint": {"A": r((A == tok.model3_suggestion).mean()), "B": r((B == tok.model3_suggestion).mean())},
                    "kappa_with_corpus_auto_tags": {"A": r(cohen_kappa_score(A, tok.auto_tag)), "B": r(cohen_kappa_score(B, tok.auto_tag))}},
            "sentiment": {"raw_agreement": r((sen.sentiment_A == sen.sentiment_B).mean()),
