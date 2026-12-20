@@ -1,7 +1,7 @@
 """Research bonus 5.3 (robustness study): synthetic code-switching at controlled rates.
 
 Monolingual English sentences from the LID test set are turned into code-switched text by replacing English words with
-their Lebanese/Egyptian-Arabic translation from a small hand-written lexicon (data/lexicons/en_to_arabizi_swap.csv),
+their Lebanese/Egyptian-Arabic translation from a small lexicon checked by a native-speaker team member (data/lexicons/en_to_arabizi_swap.csv),
 written either in Arabizi (Latin letters + digits) or in Arabic script.  For each target rate r the swap replaces
 round(r * n_english) of the sentence's English words that the lexicon covers (fewer if it covers fewer).  Swapped
 words get the gold tag `arabizi` (Latin) or `arabic` (script); every other token keeps its original gold tag.

@@ -93,7 +93,7 @@ Transliterator (2,694 unseen words): exact match 0.438 / CER 0.185 vs. rule base
 Full tables: `results/headline_comparison.csv`, `results/ablations.csv`, `results/hparam_sweep_m1_lid.json`, notebook 05.
 
 ## Research bonus: robustness to synthetic code-switching
-117 English-only test sentences are turned into code-switched text by swapping English words for Levantine/Egyptian Arabic from a 148-word hand-written lexicon, in Arabizi or Arabic script, at rates up to 39 % of all tokens (3 seeds per rate). Overall LID token accuracy:
+117 English-only test sentences are turned into code-switched text by swapping English words for Levantine/Egyptian Arabic from a 148-word lexicon checked by a native-speaker team member, in Arabizi or Arabic script, at rates up to 39 % of all tokens (3 seeds per rate). Overall LID token accuracy:
 
 | Model | No switches | Arabizi, 16 % | Arabizi, 39 % | Arabic script, 16 % | Arabic script, 39 % |
 |---|---|---|---|---|---|
