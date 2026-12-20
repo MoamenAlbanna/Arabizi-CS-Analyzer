@@ -1,0 +1,244 @@
+\documentclass[11pt]{article}
+\usepackage[final]{acl}
+\usepackage{times}
+\usepackage{latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+
+\title{Scratch, Pretrained or Shared? Word-Level Language Identification,\\Normalisation and Sentiment for Code-Switched Arabizi}
+
+\author{Moamen Mohamed \\ ID 2305328 \And
+  Omar Ahmed \\ ID 2305082 \And
+  Belal Salah \\ ID 2305335 \AND
+  Mahmoud Magdy \\ ID 2305332 \And
+  Ziad Nasser \\ ID 2305438}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Arab social-media users mix Arabic dialects with English and French and write Arabic in two scripts: Arabic letters and \emph{Arabizi}, Latin letters with digits for sounds Latin lacks. We build an analyzer that tags every word with its language, rewrites Arabizi in Arabic script, and classifies sentiment, and we compare three approaches: a Transformer implemented from scratch, XLM-RoBERTa fine-tuned per task, and a multitask model with one shared XLM-R encoder. The multitask model is best on both tasks (0.896 language-ID macro-F1, 0.798 sentiment macro-F1). Pretraining is not a free win: a 4.6M-parameter scratch model trained for six CPU minutes beats both XLM-R models on Tunisian Arabizi sentiment, and character n-gram baselines come close to the best system. Errors concentrate at switch points. A robustness study with synthetic switches shows that XLM-R copes best with Arabizi switches but misses most isolated Arabic-script words, which character-aware models never do. We release a 75-sentence sample annotated by two team members (token $\kappa=0.78$).
+\end{abstract}
+
+\section{Introduction}
+A sentence such as \emph{el movie kanet gamda gedan} (``the movie was really great'', usually written with \emph{kanet} in Arabic letters) contains two languages and, in the original, two scripts within five words. Most NLP tools assume one language and one script per text and fail on such input. Code-switching is the norm rather than the exception in Arab social media, and Arabizi adds a second difficulty: digits stand for letters (3~=~\emph{ain}, 7~=~\emph{haa}, 2~=~hamza), spellings are unstandardised, and many short Arabizi words (\emph{ma, la, ya, be}) are also English or French strings.
+
+We address three tasks: (1)~\textbf{word-level language identification} (LID) with six tags: \texttt{arabizi}, \texttt{english}, \texttt{french}, \texttt{arabic} (Arabic script), \texttt{shared} (named entities and words of several lexicons) and \texttt{other}; (2)~\textbf{normalisation}, transliterating Arabizi into Arabic script; and (3)~\textbf{sentence sentiment}. LID is sequence labelling, where a word's tag depends on its neighbours (\emph{la} is Arabizi in \emph{la2 la} but French in \emph{la vie}); sentiment is classification.
+
+Our contributions are: (i)~a controlled comparison of a from-scratch Transformer, fine-tuned XLM-R and a multitask XLM-R on the same pipeline, with traditional baselines, ablations of normalisation and character features, and error analysis by switch point, script and dialect; (ii)~a robustness study that measures how each model degrades as the share of switched words rises; and (iii)~a small annotated sample with inter-annotator agreement. This paper accompanies our NLP final project (Option~1, Cross-Lingual Code-Switching Analyzer); all code, models and results are public.\footnote{\url{https://github.com/MoamenAlbanna/Arabizi-CS-Analyzer}}
+
+\section{Background and Related Work}
+\paragraph{Code-switching.} Shared tasks on language identification in code-switched data \citep{solorio-etal-2014-overview} and benchmarks such as LinCE \citep{aguilar-etal-2020-lince} and GLUECoS \citep{khanuja-etal-2020-gluecos} framed word-level LID as sequence labelling and showed that context and character features matter. \citet{das-gamback-2014-identifying} introduced the Code-Mixing Index (CMI) used here to describe our data.
+
+\paragraph{Arabizi.} \citet{darwish-2014-arabizi} detected Arabizi and converted it to Arabic script, and \citet{bies-etal-2014-transliteration} built a parallel Arabizi--Arabic corpus. \citet{shehadi-wintner-2022-identifying} released the corpus we use and tagged it with a CRF over hand-crafted and language-detector features (0.95 accuracy, 0.86 macro-F1 in 10-fold cross-validation).
+
+\paragraph{Models.} We implement the Transformer \citep{vaswani-2017-attention} ourselves and fine-tune XLM-RoBERTa \citep{conneau-etal-2020-unsupervised}, a multilingual encoder pretrained on 100 languages, through Hugging Face Transformers \citep{wolf-etal-2020-transformers}. Baselines use CRFs \citep{lafferty-2001-crf} and scikit-learn \citep{pedregosa-2011-sklearn}.
+
+\section{Data}
+\paragraph{Language ID.} The Arabizi code-switching corpus of \citet{shehadi-wintner-2022-identifying} (Reddit and Twitter, mostly Levantine and Egyptian): 2,638 sentences and 29,787 tokens. English dominates (56\% of tokens), followed by Arabizi (4,861), \texttt{other} (4,159), Arabic script (2,671) and \texttt{shared} (1,398); French has only 149 tokens. 24.1\% of sentences switch language mid-sentence (mean CMI 26.8 among them), and only 22.3\% of Arabizi tokens contain a Franco digit, so most Arabizi looks like English or French. We split 80/10/10 \emph{by post} so that sentences of one post never cross splits (23,474 / 2,889 / 3,424 tokens).
+
+\paragraph{Sentiment.} TUNIZI \citep{fourati-2020-tunizi}, Tunisian Arabizi YouTube comments (2,944 texts, balanced), and the positive and negative tweets of ASTD \citep{nabil-etal-2015-astd}, Egyptian Arabic script (2,483 texts, 2:1 negative). We split 80/10/10 stratified by source and label. Script is therefore confounded with dialect and source, which we keep in mind when reading results.
+
+\paragraph{Transliteration.} 53,776 Latin--Arabic word pairs from the Moroccan Darija Open Dataset \citep{doda-2024}, split by Arabic target word so that test words are unseen.
+
+\paragraph{Cleaning.} We removed an empty token, duplicated sentences and texts, and five sentiment texts with contradictory labels, and fixed a label-parsing bug that had read TUNIZI's ``$-1$'' as positive. The token ``na'' is valid Arabizi, so files are read without missing-value detection.
+
+\paragraph{Self-annotated sample.} We drew 150 sentences from the raw, unlabelled part of the corpus and wrote guidelines; two team members labelled the first 75 (979 tokens) independently (Section~\ref{sec:sample}).
+
+\section{System}
+All approaches plug into one pipeline (Figure~\ref{fig:pipeline}): a tagger assigns language tags, a normaliser transliterates tokens tagged \texttt{arabizi}, and a classifier predicts sentiment.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.8\textwidth]{fig_pipeline.png}
+\caption{The analyzer. Each of the three models provides the tagger and the classifier; Model~3 uses one shared encoder for both.}
+\label{fig:pipeline}
+\end{figure*}
+
+\paragraph{Preprocessing.} We never remove punctuation (it is a tag and carries sentiment) or digits (they are letters in Arabizi). For LID, normalisation is limited to lower-casing, elongation (Latin 3+ repeats to 2), folding Franco variants (7'$\to$5) and Arabic orthography, so that it does not depend on the tag it should help predict. For sentiment, the full pipeline tags each token with the Model-1 tagger, maps 64 frequent Arabizi function words from a lexicon, transliterates the remaining \texttt{arabizi} tokens with our encoder--decoder, normalises Arabic and maps English written in Arabic letters back to Latin.
+
+\paragraph{Model 1: Transformer from scratch.} Scaled dot-product attention, multi-head attention (4 heads, $d_{model}=128$), padding and causal masks, sinusoidal positions and pre-LayerNorm encoder and decoder blocks are our own PyTorch code; no built-in Transformer module is used. Each word is a 128-d embedding concatenated with a character CNN (widths 2/3/4, 32 filters each), with 10\% word dropout so that unseen words rely on characters. Two encoder layers feed a per-token LID head or a mean-pooled sentiment head (4.6M parameters for both models). The transliterator is a character-level encoder--decoder (3+3 layers) with cross-attention, label smoothing 0.1 and greedy decoding.
+
+\paragraph{Model 2: fine-tuned XLM-R.} \texttt{xlm-roberta-base} (278M parameters) fine-tuned separately per task. To fit in 8\,GB of CPU memory we freeze the 250k$\times$768 word-embedding matrix and train the 12 layers and heads (86M parameters). LID reads each word's first sub-word; sentiment reads the \texttt{<s>} state. Sentences are cut at 64 words or 128 sub-words, which leaves 30 of 3,424 test tokens (0.9\%) unscored.
+
+\paragraph{Model 3: multitask.} The same architecture with both heads on one encoder. The datasets do not overlap, so each step draws a batch from one task; an epoch covers every batch of both tasks in shuffled order, and early stopping uses the mean of the two validation macro-F1 scores. As a control we also train the scratch encoder this way.
+
+\paragraph{Baselines.} A linear-chain CRF over word, affix, casing, digit, script and context features, and TF-IDF word 1--2-grams plus character 2--5-grams with class-balanced logistic regression. Hyper-parameters were chosen on validation.
+
+\section{Experimental Setup}
+All models use AdamW, gradient clipping at 1.0, validation after each epoch, early stopping and best-checkpoint restoring. Model~1 uses lr $10^{-3}$ (LID) and $5\cdot10^{-4}$ (sentiment), batch 32, up to 40 epochs with patience 6; XLM-R uses lr $2\cdot10^{-5}$ for the encoder and $10^{-3}$ for heads, 10\% warm-up, batch 16 and at most 5 epochs. A one-factor-at-a-time search over width, depth, learning rate and dropout confirmed two layers and $d_{model}=128$: one layer underfits (validation macro-F1 0.752) and four overfit (0.744) against 0.791 for the default; a learning rate of $3\cdot10^{-3}$ gave the best validation score (0.846) but only 0.778 on test, because the validation set holds very few French and \texttt{shared} tokens. LID is scored by token accuracy and macro-F1 over the six tags; sentiment by macro-F1; transliteration by exact match and character error rate (CER). Everything ran on two CPU cores without a GPU (Model~1: 6 minutes; Model~3: 94 minutes). The main Model-1 configuration was run with three seeds.
+
+\section{Results}
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lccc}
+\toprule
+ & LID acc & LID F1 & Sent.\ F1 \\
+\midrule
+CRF baseline & 0.946 & 0.838 & -- \\
+TF-IDF + LR & -- & -- & 0.788 \\
+Model 1 (scratch) & 0.928 & 0.760 & 0.758 \\
+\quad 3 seeds & -- & .775$\pm$.012 & .743$\pm$.011 \\
+Model 2 (XLM-R) & \textbf{0.964} & 0.878 & 0.748 \\
+Model 3 (multitask) & 0.963 & \textbf{0.896} & \textbf{0.798} \\
+Multitask, scratch & 0.928 & 0.748 & 0.739 \\
+\bottomrule
+\end{tabular}
+\caption{Test results. F1 is macro-F1.}
+\label{tab:main}
+\end{table}
+
+\paragraph{Main comparison.} Table~\ref{tab:main} shows that the multitask XLM-R is the best system on both tasks. It matches Model~2 on LID accuracy but improves macro-F1 (0.878$\to$0.896), mostly on the rare classes, and it improves sentiment by 0.050. Sharing helps only with a pretrained encoder: the scratch multitask control loses on both tasks, so a small encoder lacks the capacity to serve both. Pretraining lifts LID macro-F1 from 0.760 to 0.878, with the largest gains on \texttt{shared} (0.557$\to$0.785) and French (0.235$\to$0.615, from 6 test tokens; Table~\ref{tab:pertag}). Arabic script is almost solved by every model because the script alone identifies it.
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{lrcccc}
+\toprule
+Tag & $n$ & CRF & M1 & M2 & M3 \\
+\midrule
+arabizi & 510 & .908 & .899 & .938 & .936 \\
+english & 1,999 & .967 & .959 & .981 & .979 \\
+french & 6 & .600 & .235 & .615 & .727 \\
+arabic & 329 & 1.00 & .988 & .995 & .995 \\
+shared & 141 & .604 & .557 & .785 & .784 \\
+other & 439 & .947 & .922 & .952 & .955 \\
+\bottomrule
+\end{tabular}
+\caption{LID F1 per tag on the test set ($n$ = test tokens).}
+\label{tab:pertag}
+\end{table}
+
+\paragraph{Traditional baselines.} The CRF (0.838) beats the scratch Transformer on LID, and character n-gram TF-IDF reaches 0.788 sentiment macro-F1, within 0.010 of Model~3 and best of all systems on Tunisian Arabizi (0.803). With 2,113 LID sentences and 4,341 sentiment texts, good character features are worth more than depth.
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{lcc}
+\toprule
+Model 1 & No norm. & Norm. \\
+\midrule
+LID, no char CNN & 0.742 & 0.736 \\
+LID, char CNN & 0.760 & 0.782 \\
+Sentiment, no char CNN & 0.685 & 0.713 \\
+Sentiment, char CNN & 0.758 & 0.735 \\
+\midrule
+Model 2 LID & 0.878 & 0.870 \\
+Model 2 sentiment & 0.748 & 0.773 \\
+\bottomrule
+\end{tabular}
+\caption{Ablations (test macro-F1).}
+\label{tab:abl}
+\end{table}
+
+\paragraph{Ablations.} Character features are the most important part of Model~1 (Table~\ref{tab:abl}): +0.02 to +0.05 LID macro-F1 and +0.07 sentiment. Normalisation interacts with them. For the scratch sentiment model it helps only without the character CNN (+0.028), because both reduce word sparsity; with the CNN it hurts ($-0.023$), because transliteration errors erase the Franco spelling cues the CNN uses. For XLM-R the opposite holds: rewriting Franco in Arabic script turns it into text the encoder has seen and lifts sentiment by 0.025 (Tunisian 0.685$\to$0.721). The learned transliterator beats a rule-based mapping (exact match 0.438 vs 0.335, CER 0.185 vs 0.224) but fails on Egyptian \emph{g}, rare in its Moroccan training pairs, so the pipeline rewrites \emph{g} as \emph{j} first.
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{lccc}
+\toprule
+ & TUNIZI & ASTD & All \\
+ & (Arabizi) & (Arabic) & \\
+\midrule
+TF-IDF + LR & \textbf{0.803} & 0.742 & 0.788 \\
+Model 1 & 0.789 & 0.688 & 0.758 \\
+Model 2 & 0.685 & 0.819 & 0.748 \\
+Model 3 & 0.752 & \textbf{0.842} & \textbf{0.798} \\
+Multitask, scratch & 0.748 & 0.703 & 0.739 \\
+\bottomrule
+\end{tabular}
+\caption{Sentiment macro-F1 by dataset (dialect and script).}
+\label{tab:sent}
+\end{table}
+
+\paragraph{Dialect and script.} The model families fail in opposite places. Model~1 is best on Tunisian Arabizi sentiment (0.789) and weakest on Egyptian Arabic script (0.688); Model~2 is the reverse (0.685 and 0.819; Table~\ref{tab:sent}). XLM-R splits Arabizi into 2.05 sub-words per word (English: 1.21), and only 34\% of Arabizi words stay whole (English: 83\%), so it must learn Franco from fine-tuning alone. Multitask training narrows the gap (Tunisian 0.752, Egyptian 0.842), consistent with the LID task teaching the shared encoder Franco cues.
+
+\section{Analysis}
+\paragraph{Switch points.} Every model is 9--14 points less accurate on the first word after a switch than on monolingual text (Table~\ref{tab:switch}) (Model~1: 0.814 vs 0.950; Model~3: 0.887 vs 0.973). The new word is tagged partly from neighbours that still belong to the previous language. A Franco digit is almost a sure Arabizi signal (97.6\% recall for Model~1, 100\% for XLM-R); Arabizi written with letters only is the hard case (0.894 for Model~1). Half of Model~1's errors involve \texttt{shared}: names such as \emph{Israel} or \emph{Arab} are tagged \texttt{shared} in some gold sentences and \texttt{english} in others.
+
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrcccc}
+\toprule
+Context & $n$ & M1 & MT-s & M2 & M3 \\
+\midrule
+At switch point & 177 & .814 & .819 & .853 & .887 \\
+Rest of CS sentence & 1,036 & .903 & .894 & .957 & .955 \\
+Monolingual & 2,200 & .950 & .952 & .976 & .973 \\
+\midrule
+Franco with digit & 125 & .976 & .960 & 1.00 & 1.00 \\
+Franco, letters only & 385 & .894 & .792 & .922 & .919 \\
+\bottomrule
+\end{tabular}
+\caption{LID accuracy by switching context and by Arabizi spelling (MT-s: scratch multitask).}
+\label{tab:switch}
+\end{table}
+
+\paragraph{Qualitative errors.} Typical Model-1 errors at switch points: in \emph{baheb ahshor ``ima star trusting men''}, the English words \emph{ima} and \emph{star} are tagged Arabizi from the preceding context, and \emph{men} (gold \texttt{other}) is tagged Arabizi as well. Ambiguous short words fail in Arabizi context (\emph{be} tagged English in \emph{rje3et 3am cherik hala2 be 7amle}). In sentiment, the Tunisian comment \emph{tfarajt 3liih foukk 5 marattt} (``I watched it more than 5 times'') is positive but predicted negative by every model: the sentiment is carried by elongation and a number, not by a sentiment word. Egyptian tweets are longer (15.3 vs 8.3 words), often political and sarcastic.
+
+\paragraph{Robustness to synthetic switching.} We turned the 117 English-only test sentences (1,689 tokens) into code-switched text by replacing English words with Levantine/Egyptian translations from a 148-word lexicon, written in Arabizi or Arabic script. The lexicon was drafted with AI assistance and checked word by word by a native-speaker team member, and it covers 47.8\% of English tokens. Target rates of 0--100\% of English words switch up to 39\% of all tokens; each rate uses three seeds (standard deviation $\le$0.6 points), and swapped words receive the gold tag \texttt{arabizi} or \texttt{arabic}.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.78\textwidth]{fig_robustness.png}
+\caption{Robustness to synthetic code-switching. Left: overall token accuracy as English words are swapped for Arabizi. Right: accuracy on swapped Arabic-script words only.}
+\label{fig:robust}
+\end{figure*}
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{lcccc}
+\toprule
+ & 0\% & AZ 39\% & AR 16\% & AR 39\% \\
+\midrule
+CRF & 96.5 & 84.0 & 96.0 & 95.4 \\
+Model 1 & 95.7 & 85.2 & 95.4 & 93.6 \\
+Model 2 & 96.2 & 90.1 & 91.3 & 93.3 \\
+Model 3 & 95.9 & 90.2 & 89.4 & 92.2 \\
+\bottomrule
+\end{tabular}
+\caption{Token accuracy (\%) with Arabizi (AZ) or Arabic-script (AR) switches at a given share of tokens.}
+\label{tab:robust}
+\end{table}
+
+With Arabizi switches (Figure~\ref{fig:robust}, Table~\ref{tab:robust}), the XLM-R models lose about 6 points at the highest rate, against 10.5 for Model~1 and 12.5 for the CRF. Lone Arabizi words in English context are hard for all models (54--60\% correct at about 8\% switched tokens), and the remaining English words also suffer: at the highest rate Model~1 and the CRF tag only 82.6\% and 82.4\% of them correctly, against 91.7\% and 91.8\% for Models~2 and~3. With Arabic-script switches the ranking turns round. The CRF and Model~1 tag 98--100\% of switched words correctly because they see the letters, while Models~2 and~3 get only 45.7\% and 42.7\% when switches are rare; Model~3 calls 204 of 391 such words English. Only 38 of the 1,985 Arabic-script training tokens (1.9\%) appear as a minority inside another-language sentence, so the fine-tuned encoders learned to trust sentence context over script. Pretraining helps where spelling is ambiguous; explicit character or script features help where spelling is decisive. The swaps are word for word, so syntax stays English and no clitics are attached.
+
+\paragraph{Self-annotated sample.}\label{sec:sample}
+Two team members (A and B) labelled 75 new sentences (979 tokens) with language tags and sentence sentiment (positive, negative, neutral). Both worked from a workbook that showed Model~3's guess next to each word, although our guidelines asked the second annotator to label without it; they agree with that guess on 95.7\% and 86.6\% of tokens, so agreement is an upper bound and Model~3 is favoured. Token-level Cohen's $\kappa$ is 0.78 (87.7\% raw agreement), 0.84 on alphabetic tokens; most disagreements are one annotator tagging 61 punctuation marks and numbers as \texttt{shared}. Sentiment $\kappa$ is 0.48, mostly neutral versus polar. On the 859 tokens both annotators agree on, accuracy is 0.970 for Model~3, 0.960 for Model~2, 0.922 for the CRF and 0.907 for Model~1 (macro-F1 0.919, 0.895, 0.842, 0.822), the same ranking as on the test set.
+
+\section{System Demonstration}
+The trained models are served by a web application (Gradio, plus a Streamlit version for free hosting) in which a user types or uploads text, chooses a model or compares all of them side by side, and sees each word coloured by its tag, the normalised text and the sentiment with its probability. A help tab answers questions about the application with retrieval-augmented generation in its simplest, extractive form: the application documentation is split into 13 sections, our own BM25 implementation \citep{robertson-2009-bm25} ($k_1=1.5$, $b=0.75$) retrieves the top two, and the answer is assembled only from sentences of those sections, with the retrieved sections and scores shown. If no section scores above 1.2, the bot says that the documentation does not cover the question, so it cannot state anything the documentation does not say.
+
+\section{Conclusion}
+A multitask XLM-R encoder trained jointly for language identification and sentiment is the best of our systems, and sharing the encoder helps because LID teaches it Franco cues that sentiment then uses. Yet on this small, Arabizi-heavy data a 4.6M-parameter scratch Transformer with a character CNN trains in six CPU minutes, beats XLM-R on Tunisian Arabizi sentiment, and is far more robust to isolated Arabic-script words; character n-gram and CRF baselines come close to the best systems. Errors concentrate at switch points, on Arabizi written without digits and on the subjective \texttt{shared} class. Future work: give XLM-R character features (we lacked the memory), train with synthetic switches, train the transliterator on Egyptian and Levantine pairs, and label the rest of our sample without model suggestions.
+
+\section*{Limitations}
+Sentiment results mix dialect and script effects, because each script comes from one source. The transliterator was trained on Moroccan pairs. French has 149 training tokens. All models were trained on CPU: XLM-R ran with frozen word embeddings for at most 5 epochs, and its character-feature ablation could not be run in 8\,GB of memory. Ablations used one seed each. The annotated sample is small, and its annotators saw model suggestions. The robustness study uses word-for-word swaps and a small lexicon.
+
+\section*{Ethics Statement}
+All texts are public social-media posts from published datasets; we store no usernames. The data contains insults and political and religious content. A sentiment model trained on two dialects can misjudge speakers of others, so the system should not be used to moderate or rank people without human review.
+
+\paragraph{Use of AI tools.} Parts of the code, documentation, report and this paper were drafted with an AI assistant (Claude, Anthropic), and the swap lexicon was drafted with its help. The team ran the experiments, checked the numbers against the result files in the repository, labelled the annotated sample and checked the lexicon, and takes responsibility for all content.
+
+\bibliography{references}
+
+\appendix
+\section{Individual Contributions}
+\label{sec:contrib}
+\small
+\begin{tabular}{p{0.25\columnwidth}p{0.62\columnwidth}}
+\toprule
+Member & Owned \\
+\midrule
+Moamen Mohamed & Data loading, cleaning, splits, EDA, annotation guidelines; CRF and TF-IDF baselines \\
+Omar Ahmed & Preprocessing, Franco normalisation, transliterator and normalisation ablation; checked the swap lexicon \\
+Belal Salah & Model 1 (attention, masks, encoder, decoder); character-feature ablation and hyper-parameter search; annotator A \\
+Mahmoud Magdy & Model 2 fine-tuning and tokenizer analysis; evaluation and error analysis; annotator B \\
+Ziad Nasser & Model 3 (multitask); comparison, pipeline, demo app and RAG chatbot \\
+All & Robustness study \\
+\bottomrule
+\end{tabular}
+
+\end{document}

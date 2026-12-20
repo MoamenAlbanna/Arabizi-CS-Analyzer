@@ -1,0 +1,119 @@
+\begin{thebibliography}{16}
+\providecommand{\natexlab}[1]{#1}
+
+\bibitem[{Aguilar et~al.(2020)Aguilar, Kar, and
+  Solorio}]{aguilar-etal-2020-lince}
+Gustavo Aguilar, Sudipta Kar, and Thamar Solorio. 2020.
+\newblock {LinCE}: A centralized benchmark for linguistic code-switching
+  evaluation.
+\newblock In \emph{Proceedings of the 12th Language Resources and Evaluation
+  Conference}.
+
+\bibitem[{Bies et~al.(2014)Bies, Song, Maamouri, Grimes, Lee, Wright, Strassel,
+  Habash, Eskander, and Rambow}]{bies-etal-2014-transliteration}
+Ann Bies, Zhiyi Song, Mohamed Maamouri, Stephen Grimes, Haejoong Lee, Jonathan
+  Wright, Stephanie Strassel, Nizar Habash, Ramy Eskander, and Owen Rambow.
+  2014.
+\newblock Transliteration of {A}rabizi into {A}rabic orthography: Developing a
+  parallel annotated {A}rabizi-{A}rabic script {SMS}/chat corpus.
+\newblock In \emph{Proceedings of the EMNLP 2014 Workshop on Arabic Natural
+  Language Processing}.
+
+\bibitem[{Conneau et~al.(2020)Conneau, Khandelwal, Goyal, Chaudhary, Wenzek,
+  Guzm{\'a}n, Grave, Ott, Zettlemoyer, and
+  Stoyanov}]{conneau-etal-2020-unsupervised}
+Alexis Conneau, Kartikay Khandelwal, Naman Goyal, Vishrav Chaudhary, Guillaume
+  Wenzek, Francisco Guzm{\'a}n, Edouard Grave, Myle Ott, Luke Zettlemoyer, and
+  Veselin Stoyanov. 2020.
+\newblock Unsupervised cross-lingual representation learning at scale.
+\newblock In \emph{Proceedings of the 58th Annual Meeting of the Association
+  for Computational Linguistics}.
+
+\bibitem[{Darwish(2014)}]{darwish-2014-arabizi}
+Kareem Darwish. 2014.
+\newblock Arabizi detection and conversion to {A}rabic.
+\newblock In \emph{Proceedings of the EMNLP 2014 Workshop on Arabic Natural
+  Language Processing}.
+
+\bibitem[{Das and Gamb{\"a}ck(2014)}]{das-gamback-2014-identifying}
+Amitava Das and Bj{\"o}rn Gamb{\"a}ck. 2014.
+\newblock Identifying languages at the word level in code-mixed {I}ndian social
+  media text.
+\newblock In \emph{Proceedings of the 11th International Conference on Natural
+  Language Processing}.
+
+\bibitem[{Fourati et~al.(2020)Fourati, Messaoudi, and
+  Haddad}]{fourati-2020-tunizi}
+Chayma Fourati, Abir Messaoudi, and Hatem Haddad. 2020.
+\newblock {TUNIZI}: a {T}unisian {A}rabizi sentiment analysis dataset.
+\newblock In \emph{AfricaNLP Workshop at ICLR}.
+
+\bibitem[{Khanuja et~al.(2020)Khanuja, Dandapat, Srinivasan, Sitaram, and
+  Choudhury}]{khanuja-etal-2020-gluecos}
+Simran Khanuja, Sandipan Dandapat, Anirudh Srinivasan, Sunayana Sitaram, and
+  Monojit Choudhury. 2020.
+\newblock {GLUECoS}: An evaluation benchmark for code-switched {NLP}.
+\newblock In \emph{Proceedings of the 58th Annual Meeting of the Association
+  for Computational Linguistics}.
+
+\bibitem[{Lafferty et~al.(2001)Lafferty, McCallum, and
+  Pereira}]{lafferty-2001-crf}
+John Lafferty, Andrew McCallum, and Fernando Pereira. 2001.
+\newblock Conditional random fields: Probabilistic models for segmenting and
+  labeling sequence data.
+\newblock In \emph{Proceedings of the 18th International Conference on Machine
+  Learning}.
+
+\bibitem[{Nabil et~al.(2015)Nabil, Aly, and Atiya}]{nabil-etal-2015-astd}
+Mahmoud Nabil, Mohamed Aly, and Amir Atiya. 2015.
+\newblock {ASTD}: {A}rabic sentiment tweets dataset.
+\newblock In \emph{Proceedings of the 2015 Conference on Empirical Methods in
+  Natural Language Processing}.
+
+\bibitem[{Outchakoucht and Es-Samaali(2024)}]{doda-2024}
+Aissam Outchakoucht and Hamza Es-Samaali. 2024.
+\newblock {DODa}: Darija open dataset.
+\newblock \url{https://github.com/darija-open-dataset}.
+\newblock CC BY-NC 4.0.
+
+\bibitem[{Pedregosa et~al.(2011)}]{pedregosa-2011-sklearn}
+Fabian Pedregosa et~al. 2011.
+\newblock Scikit-learn: Machine learning in {P}ython.
+\newblock \emph{Journal of Machine Learning Research}, 12:2825--2830.
+
+\bibitem[{Robertson and Zaragoza(2009)}]{robertson-2009-bm25}
+Stephen Robertson and Hugo Zaragoza. 2009.
+\newblock The probabilistic relevance framework: {BM25} and beyond.
+\newblock \emph{Foundations and Trends in Information Retrieval},
+  3(4):333--389.
+
+\bibitem[{Shehadi and Wintner(2022)}]{shehadi-wintner-2022-identifying}
+Safaa Shehadi and Shuly Wintner. 2022.
+\newblock Identifying code-switching in {A}rabizi.
+\newblock In \emph{Proceedings of the Seventh Arabic Natural Language
+  Processing Workshop}, pages 194--204.
+
+\bibitem[{Solorio et~al.(2014)Solorio, Blair, Maharjan, Bethard, Diab, Ghoneim,
+  Hawwari, AlGhamdi, Hirschberg, Chang, and Fung}]{solorio-etal-2014-overview}
+Thamar Solorio, Elizabeth Blair, Suraj Maharjan, Steven Bethard, Mona Diab,
+  Mahmoud Ghoneim, Abdelati Hawwari, Fahad AlGhamdi, Julia Hirschberg, Alison
+  Chang, and Pascale Fung. 2014.
+\newblock Overview for the first shared task on language identification in
+  code-switched data.
+\newblock In \emph{Proceedings of the First Workshop on Computational
+  Approaches to Code Switching}.
+
+\bibitem[{Vaswani et~al.(2017)Vaswani, Shazeer, Parmar, Uszkoreit, Jones,
+  Gomez, Kaiser, and Polosukhin}]{vaswani-2017-attention}
+Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones,
+  Aidan~N. Gomez, {\L}ukasz Kaiser, and Illia Polosukhin. 2017.
+\newblock Attention is all you need.
+\newblock In \emph{Advances in Neural Information Processing Systems}.
+
+\bibitem[{Wolf et~al.(2020)}]{wolf-etal-2020-transformers}
+Thomas Wolf et~al. 2020.
+\newblock Transformers: State-of-the-art natural language processing.
+\newblock In \emph{Proceedings of the 2020 Conference on Empirical Methods in
+  Natural Language Processing: System Demonstrations}.
+
+\end{thebibliography}
